@@ -11,8 +11,8 @@ Version 1.3.0 is the current release: the 1.3.0 GitHub Release carries the workb
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-SACCR/blob/6465e320cc45f41eaeff6a04d95a22297c38aa6f/README.md) — content SHA-256 `318276142378a0f4d07008949fa5edc3cb7f82b913a282df98ecb25908c48ca8`
-- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/6465e320cc45f41eaeff6a04d95a22297c38aa6f/docs/methodology/README.md) — content SHA-256 `45fdb9b022d645455e24631ed2784e6753419ba05332b3033e61f1f5945febca`
+- [README.md](https://github.com/danielep71/K-SACCR/blob/ecb734750dce45b39ba591625a78e30ec859d54c/README.md) — content SHA-256 `25807b79a536a5a04164e4a7abda9ee0cb41dc671a7a67229e268657deda4b59`
+- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/ecb734750dce45b39ba591625a78e30ec859d54c/docs/methodology/README.md) — content SHA-256 `33a3b8b1470b49ed339567da8df0f64d56ef68a5632f76c90a291979020ae735`
 - Published release: [v1.3.0](https://github.com/danielep71/K-SACCR/releases/tag/v1.3.0) (2026-11-28T07:56:39Z)
 
 ### 🏁 Milestones (tracking only)
@@ -23,17 +23,17 @@ Version 1.3.0 is the current release: the 1.3.0 GitHub Release carries the workb
 - [v1.2.0 - Excel Ribbon Interface](https://github.com/danielep71/K-SACCR/milestone/4): closed; 14 closed / 0 open issues.
 - [v1.3.0 - Diagnostics and Independent Validation](https://github.com/danielep71/K-SACCR/milestone/5): closed; 59 closed / 0 open issues.
 - [v1.4.0 - Advanced Products and FX Provenance](https://github.com/danielep71/K-SACCR/milestone/6): open; 0 closed / 3 open issues.
-- [v1.5.0 - Simplified SA-CCR](https://github.com/danielep71/K-SACCR/milestone/7): open; 0 closed / 2 open issues.
+- [v1.5.0 - Simplified SA-CCR](https://github.com/danielep71/K-SACCR/milestone/7): open; 0 closed / 3 open issues.
 - [v1.6.0 - Original Exposure Method](https://github.com/danielep71/K-SACCR/milestone/8): open; 0 closed / 2 open issues.
 - v1.8.0 - Securities Financing Transactions: historical snapshot recorded open; 0 closed / 1 open issues. Milestone URL no longer available as of 2026-10-27.
 - v1.9.0 - Regulatory CVA Risk: historical snapshot recorded open; 0 closed / 1 open issues. Milestone URL no longer available as of 2026-10-27.
 - v1.10.0 - Risk-Weighted Assets and Capital: historical snapshot recorded open; 0 closed / 2 open issues. Milestone URL no longer available as of 2026-10-27.
 - [v1.0.1 - Post release hardening](https://github.com/danielep71/K-SACCR/milestone/13): closed; 9 closed / 0 open issues.
 - [v1.0.2 - Clearing Coverage and CCP Completeness](https://github.com/danielep71/K-SACCR/milestone/14): closed; 10 closed / 0 open issues.
-- [v1.7.0 - Python Desktop Application and Standalone Python Engine](https://github.com/danielep71/K-SACCR/milestone/15): open; 0 closed / 17 open issues.
-- [v1.3.5 - COREP Templates](https://github.com/danielep71/K-SACCR/milestone/16): open; 0 closed / 3 open issues.
+- [v2.0.0 - Python Desktop Application and Standalone Python Engine](https://github.com/danielep71/K-SACCR/milestone/15): open; 5 closed / 18 open issues.
+- [v1.3.5 - COREP Templates](https://github.com/danielep71/K-SACCR/milestone/16): open; 6 closed / 5 open issues.
 - v1.3.1 - Dashboard and reporting: historical snapshot recorded open; 0 closed / 0 open issues. Milestone URL no longer available as of 2026-11-11.
-- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): open; 0 closed / 10 open issues.
+- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): open; 0 closed / 11 open issues.
 
 <a id="nmd"></a>
 ## 🧩 K-IRRBB NMDs
