@@ -11,8 +11,8 @@ Version 1.3.0 is the current release: the 1.3.0 GitHub Release carries the workb
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-SACCR/blob/6465e320cc45f41eaeff6a04d95a22297c38aa6f/README.md) — content SHA-256 `318276142378a0f4d07008949fa5edc3cb7f82b913a282df98ecb25908c48ca8`
-- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/6465e320cc45f41eaeff6a04d95a22297c38aa6f/docs/methodology/README.md) — content SHA-256 `45fdb9b022d645455e24631ed2784e6753419ba05332b3033e61f1f5945febca`
+- [README.md](https://github.com/danielep71/K-SACCR/blob/d452b1ebd0deab908e2d103c72b00680c8064229/README.md) — content SHA-256 `ad014a159d9d74e3a9d69e64171f8e3a2fbf724f1f4af682d285a498706366f1`
+- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/d452b1ebd0deab908e2d103c72b00680c8064229/docs/methodology/README.md) — content SHA-256 `7db20abf49ea028dd5e36271a645bcc39c37dc4c1cee676f3ba01881dfccf5ca`
 - Published release: [v1.3.0](https://github.com/danielep71/K-SACCR/releases/tag/v1.3.0) (2026-11-28T07:56:39Z)
 
 ### 🏁 Milestones (tracking only)
@@ -23,17 +23,17 @@ Version 1.3.0 is the current release: the 1.3.0 GitHub Release carries the workb
 - [v1.2.0 - Excel Ribbon Interface](https://github.com/danielep71/K-SACCR/milestone/4): closed; 14 closed / 0 open issues.
 - [v1.3.0 - Diagnostics and Independent Validation](https://github.com/danielep71/K-SACCR/milestone/5): closed; 59 closed / 0 open issues.
 - [v1.4.0 - Advanced Products and FX Provenance](https://github.com/danielep71/K-SACCR/milestone/6): open; 0 closed / 3 open issues.
-- [v1.5.0 - Simplified SA-CCR](https://github.com/danielep71/K-SACCR/milestone/7): open; 0 closed / 2 open issues.
+- [v1.5.0 - Simplified SA-CCR](https://github.com/danielep71/K-SACCR/milestone/7): open; 0 closed / 3 open issues.
 - [v1.6.0 - Original Exposure Method](https://github.com/danielep71/K-SACCR/milestone/8): open; 0 closed / 2 open issues.
 - v1.8.0 - Securities Financing Transactions: historical snapshot recorded open; 0 closed / 1 open issues. Milestone URL no longer available as of 2026-10-27.
 - v1.9.0 - Regulatory CVA Risk: historical snapshot recorded open; 0 closed / 1 open issues. Milestone URL no longer available as of 2026-10-27.
 - v1.10.0 - Risk-Weighted Assets and Capital: historical snapshot recorded open; 0 closed / 2 open issues. Milestone URL no longer available as of 2026-10-27.
 - [v1.0.1 - Post release hardening](https://github.com/danielep71/K-SACCR/milestone/13): closed; 9 closed / 0 open issues.
 - [v1.0.2 - Clearing Coverage and CCP Completeness](https://github.com/danielep71/K-SACCR/milestone/14): closed; 10 closed / 0 open issues.
-- [v1.7.0 - Python Desktop Application and Standalone Python Engine](https://github.com/danielep71/K-SACCR/milestone/15): open; 0 closed / 17 open issues.
-- [v1.3.5 - COREP Templates](https://github.com/danielep71/K-SACCR/milestone/16): open; 0 closed / 3 open issues.
+- [v2.0.0 - Python Desktop Application and Standalone Python Engine](https://github.com/danielep71/K-SACCR/milestone/15): open; 6 closed / 18 open issues.
+- [v1.3.5 - COREP Templates](https://github.com/danielep71/K-SACCR/milestone/16): open; 6 closed / 5 open issues.
 - v1.3.1 - Dashboard and reporting: historical snapshot recorded open; 0 closed / 0 open issues. Milestone URL no longer available as of 2026-11-11.
-- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): open; 0 closed / 10 open issues.
+- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): open; 0 closed / 11 open issues.
 
 <a id="nmd"></a>
 ## 🧩 K-IRRBB NMDs
@@ -116,8 +116,8 @@ Status: working prototype, not a validated method. The repository holds a protot
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-SFTs/blob/4427adaccdc4ec7df2e67b4394965998488a947e/README.md) — content SHA-256 `81f41bf5398b8442977cbed485017f0a22008626959ea0f332c00a5bc4ebc0ea`
-- [docs/methodology/README.md](https://github.com/danielep71/K-SFTs/blob/4427adaccdc4ec7df2e67b4394965998488a947e/docs/methodology/README.md) — content SHA-256 `da10ea0b2ba72d4943ad94a6a680dc606c12ff85835380ba0a2a100ec6e8e1df`
+- [README.md](https://github.com/danielep71/K-SFTs/blob/0c89e8ec3687a1fad10ace754a74209d76cd0c0b/README.md) — content SHA-256 `33cbc044ff9303402ef1372e00452a238ddf4742b7b54671c5f42cb05d6dd731`
+- [docs/methodology/README.md](https://github.com/danielep71/K-SFTs/blob/0c89e8ec3687a1fad10ace754a74209d76cd0c0b/docs/methodology/README.md) — content SHA-256 `3c81977629faa830ea7f98f06bbdd14c3ee49bb4e4aced3bc5c1761f09694f93`
 - Published release: [v0.2.0](https://github.com/danielep71/K-SFTs/releases/tag/v0.2.0) (2026-10-30T15:40:16Z)
 
 ### 🏁 Milestones (tracking only)
@@ -125,8 +125,8 @@ Status: working prototype, not a validated method. The repository holds a protot
 - [v0.1.0 - Repo setup](https://github.com/danielep71/K-SFTs/milestone/1): closed; 32 closed / 0 open issues.
 - [v0.2.0 - Prototype setup](https://github.com/danielep71/K-SFTs/milestone/2): closed; 29 closed / 0 open issues.
 - v0.2.1: historical snapshot recorded open; 0 closed / 1 open issues. Milestone URL no longer available as of 2026-10-29.
-- [v0.3.0 - Methodology and numerical assurance](https://github.com/danielep71/K-SFTs/milestone/4): open; 7 closed / 6 open issues.
-- [v1.0.0 - First supported release](https://github.com/danielep71/K-SFTs/milestone/5): open; 0 closed / 6 open issues.
+- [v0.3.0 - Methodology and numerical assurance](https://github.com/danielep71/K-SFTs/milestone/4): open; 38 closed / 5 open issues.
+- [v1.0.0 - First supported release](https://github.com/danielep71/K-SFTs/milestone/5): open; 0 closed / 9 open issues.
 
 <a id="cva"></a>
 ## 🧩 K-CVA

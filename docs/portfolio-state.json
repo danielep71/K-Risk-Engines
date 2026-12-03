@@ -68,7 +68,7 @@
         "number": 7,
         "title": "v1.5.0 - Simplified SA-CCR",
         "state": "open",
-        "open_issues": 2,
+        "open_issues": 3,
         "closed_issues": 0,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/7"
@@ -132,10 +132,10 @@
       },
       {
         "number": 15,
-        "title": "v1.7.0 - Python Desktop Application and Standalone Python Engine",
+        "title": "v2.0.0 - Python Desktop Application and Standalone Python Engine",
         "state": "open",
-        "open_issues": 17,
-        "closed_issues": 0,
+        "open_issues": 18,
+        "closed_issues": 6,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/15"
       },
@@ -143,8 +143,8 @@
         "number": 16,
         "title": "v1.3.5 - COREP Templates",
         "state": "open",
-        "open_issues": 3,
-        "closed_issues": 0,
+        "open_issues": 5,
+        "closed_issues": 6,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/16"
       },
@@ -162,7 +162,7 @@
         "number": 18,
         "title": "v1.3.6 - Limits and Dashboard",
         "state": "open",
-        "open_issues": 10,
+        "open_issues": 11,
         "closed_issues": 0,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/18"
@@ -171,13 +171,13 @@
     "sources": [
       {
         "path": "README.md",
-        "sha256": "318276142378a0f4d07008949fa5edc3cb7f82b913a282df98ecb25908c48ca8",
-        "url": "https://github.com/danielep71/K-SACCR/blob/6465e320cc45f41eaeff6a04d95a22297c38aa6f/README.md"
+        "sha256": "ad014a159d9d74e3a9d69e64171f8e3a2fbf724f1f4af682d285a498706366f1",
+        "url": "https://github.com/danielep71/K-SACCR/blob/d452b1ebd0deab908e2d103c72b00680c8064229/README.md"
       },
       {
         "path": "docs/methodology/README.md",
-        "sha256": "45fdb9b022d645455e24631ed2784e6753419ba05332b3033e61f1f5945febca",
-        "url": "https://github.com/danielep71/K-SACCR/blob/6465e320cc45f41eaeff6a04d95a22297c38aa6f/docs/methodology/README.md"
+        "sha256": "7db20abf49ea028dd5e36271a645bcc39c37dc4c1cee676f3ba01881dfccf5ca",
+        "url": "https://github.com/danielep71/K-SACCR/blob/d452b1ebd0deab908e2d103c72b00680c8064229/docs/methodology/README.md"
       }
     ]
   },
@@ -466,8 +466,8 @@
         "number": 4,
         "title": "v0.3.0 - Methodology and numerical assurance",
         "state": "open",
-        "open_issues": 6,
-        "closed_issues": 7,
+        "open_issues": 5,
+        "closed_issues": 38,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SFTs/milestone/4"
       },
@@ -475,7 +475,7 @@
         "number": 5,
         "title": "v1.0.0 - First supported release",
         "state": "open",
-        "open_issues": 6,
+        "open_issues": 9,
         "closed_issues": 0,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SFTs/milestone/5"
@@ -484,13 +484,13 @@
     "sources": [
       {
         "path": "README.md",
-        "sha256": "81f41bf5398b8442977cbed485017f0a22008626959ea0f332c00a5bc4ebc0ea",
-        "url": "https://github.com/danielep71/K-SFTs/blob/4427adaccdc4ec7df2e67b4394965998488a947e/README.md"
+        "sha256": "33cbc044ff9303402ef1372e00452a238ddf4742b7b54671c5f42cb05d6dd731",
+        "url": "https://github.com/danielep71/K-SFTs/blob/0c89e8ec3687a1fad10ace754a74209d76cd0c0b/README.md"
       },
       {
         "path": "docs/methodology/README.md",
-        "sha256": "da10ea0b2ba72d4943ad94a6a680dc606c12ff85835380ba0a2a100ec6e8e1df",
-        "url": "https://github.com/danielep71/K-SFTs/blob/4427adaccdc4ec7df2e67b4394965998488a947e/docs/methodology/README.md"
+        "sha256": "3c81977629faa830ea7f98f06bbdd14c3ee49bb4e4aced3bc5c1761f09694f93",
+        "url": "https://github.com/danielep71/K-SFTs/blob/0c89e8ec3687a1fad10ace754a74209d76cd0c0b/docs/methodology/README.md"
       }
     ]
   },
