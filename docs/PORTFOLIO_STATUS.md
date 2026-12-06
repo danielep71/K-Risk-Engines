@@ -62,19 +62,19 @@ v0.2.0 - Workbook, data and Excel tests (in progress). The v0.1.0 foundation, cl
 <a id="frtb"></a>
 ## 🧩 K-FRTB-SA
 
-Version 0.2.0 is a prototype of the v0.2.0 — ASA prototype milestone (issue #20). It implements the Basel standardized approach (MAR21-MAR23) in Excel VBA with parameters checked against the BIS text, and every output is reconciled with an independent Python reference. Five desktop Excel sessions are recorded, on one host: a run on 323260b (evidence) and the unattended check tools\Check-FRTB-Excel.cmd (#274) on 1badef1, 21 of 21 PASS (evidence), and on 308cbc6, 24 of 24 PASS with the formatting review of every sheet (#206) (evidence), and on 27eb55a, 25 of 25 PASS with the data validation of the input and parameter sheets (#348, evidence), and on a7fa207, 27 of 27 PASS with the start sheet, the navigation bar and the protection of the sheets (#347, #349, evidence), and on 15bcf82, 27 of 28 PASS with the dark navigation bar and the catalogue of the 52 regression items; the failed check found that Reset parameters removed the duplicate-key rule (#350, fixed in #368, evidence), and on 6777292, 28 of 28 PASS after every VBA module was reformatted in the house style and the launchers were added (#374, #386, evidence), and on 6b10581, 33 of 33 PASS with the ribbon stage, the realigned sheet frame and the sheets protected for the interface only (#353, #398-#405, evidence), and on 425b49a, 35 of 35 PASS with the header notes, the codes of the findings and the ribbon tab in every build (#346, #411-#415, evidence). The long-term platform decision is open (scope), and no result is validated for regulatory use (validation).
+Version 0.2.0 is a prototype of the v0.2.0 — ASA prototype milestone (issue #20). It implements the Basel standardized approach (MAR21-MAR23) in Excel VBA with parameters checked against the BIS text, and every output is reconciled with an independent Python reference. Five desktop Excel sessions are recorded, on one host: a run on 323260b (evidence) and the unattended check tools\Check-FRTB-Excel.cmd (#274) on 1badef1, 21 of 21 PASS (evidence), and on 308cbc6, 24 of 24 PASS with the formatting review of every sheet (#206) (evidence), and on 27eb55a, 25 of 25 PASS with the data validation of the input and parameter sheets (#348, evidence), and on a7fa207, 27 of 27 PASS with the start sheet, the navigation bar and the protection of the sheets (#347, #349, evidence), and on 15bcf82, 27 of 28 PASS with the dark navigation bar and the catalogue of the 52 regression items; the failed check found that Reset parameters removed the duplicate-key rule (#350, fixed in #368, evidence), and on 6777292, 28 of 28 PASS after every VBA module was reformatted in the house style and the launchers were added (#374, #386, evidence), and on 6b10581, 33 of 33 PASS with the ribbon stage, the realigned sheet frame and the sheets protected for the interface only (#353, #398-#405, evidence), and on 425b49a, 35 of 35 PASS with the header notes, the codes of the findings and the ribbon tab in every build (#346, #411-#415, evidence), and on bc73dd9, 35 of 35 PASS with the faster notes and bars, the build that makes a new workbook from the template and the synchronization that refuses a workbook open elsewhere (#425, #427, #428, evidence). The long-term platform decision is open (scope), and no result is validated for regulatory use (validation).
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-FRTB-ASA/blob/bafa98a63563015dbad149408ac4dfe14051a2a5/README.md) — content SHA-256 `5c4a651fa45719c436146c899f11e65a51207b90154f97839de1f4505a50087a`
-- [docs/validation.md](https://github.com/danielep71/K-FRTB-ASA/blob/bafa98a63563015dbad149408ac4dfe14051a2a5/docs/validation.md) — content SHA-256 `6c2e2a383c70ca184f981af26983e7af2731cf243f2dcb08342ed743e57aa914`
+- [README.md](https://github.com/danielep71/K-FRTB-ASA/blob/a76b4e2776d9a1eb58d31f8631e0641d1e6118e7/README.md) — content SHA-256 `ec02d48e369fdcfc6a885eade340d3c6934648d38c021d31017e6822c08f3dc4`
+- [docs/validation.md](https://github.com/danielep71/K-FRTB-ASA/blob/a76b4e2776d9a1eb58d31f8631e0641d1e6118e7/docs/validation.md) — content SHA-256 `d9b38351c07343fc711f7f44dddc5cc98bc15c35544c93533252b7efaa38f88f`
 - No published stable release (drafts and prereleases excluded).
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 — Repo setup](https://github.com/danielep71/K-FRTB-ASA/milestone/1): closed; 10 closed / 0 open issues.
 - [v0.2.0 — ASA prototype](https://github.com/danielep71/K-FRTB-ASA/milestone/2): closed; 96 closed / 0 open issues.
-- [v0.3.0 — Regulatory baseline and certification scope](https://github.com/danielep71/K-FRTB-ASA/milestone/3): open; 23 closed / 2 open issues.
+- [v0.3.0 — Regulatory baseline and certification scope](https://github.com/danielep71/K-FRTB-ASA/milestone/3): open; 25 closed / 1 open issues.
 
 <a id="ssa"></a>
 ## 🧩 K-FRTB-SSA
@@ -116,8 +116,8 @@ Status: working prototype, not a validated method. The repository holds a protot
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-SFTs/blob/e6f9ad98b3d367819561ba0b629936d80a8b7400/README.md) — content SHA-256 `e1982f1b7273e1d01f99f56a5ed81fe8f2321885e711b73063d462828d14b379`
-- [docs/methodology/README.md](https://github.com/danielep71/K-SFTs/blob/e6f9ad98b3d367819561ba0b629936d80a8b7400/docs/methodology/README.md) — content SHA-256 `c47ba82a64cf68b8ddc353a70dda165e20b0170bd26ea75a190a3b34bb4bcdd7`
+- [README.md](https://github.com/danielep71/K-SFTs/blob/556498479dc56466c8c35dcbbd74e691bb232982/README.md) — content SHA-256 `4d8a61681f6b6f9e5525a18d1b88cc0efb6869abe43f6ce333266503e4ad11ac`
+- [docs/methodology/README.md](https://github.com/danielep71/K-SFTs/blob/556498479dc56466c8c35dcbbd74e691bb232982/docs/methodology/README.md) — content SHA-256 `c47ba82a64cf68b8ddc353a70dda165e20b0170bd26ea75a190a3b34bb4bcdd7`
 - Published release: [v0.2.0](https://github.com/danielep71/K-SFTs/releases/tag/v0.2.0) (2026-10-30T15:40:16Z)
 
 ### 🏁 Milestones (tracking only)
@@ -125,8 +125,8 @@ Status: working prototype, not a validated method. The repository holds a protot
 - [v0.1.0 - Repo setup](https://github.com/danielep71/K-SFTs/milestone/1): closed; 32 closed / 0 open issues.
 - [v0.2.0 - Prototype setup](https://github.com/danielep71/K-SFTs/milestone/2): closed; 29 closed / 0 open issues.
 - v0.2.1: historical snapshot recorded open; 0 closed / 1 open issues. Milestone URL no longer available as of 2026-10-29.
-- [v0.3.0 - Methodology and numerical assurance](https://github.com/danielep71/K-SFTs/milestone/4): open; 41 closed / 3 open issues.
-- [v1.0.0 - First supported release](https://github.com/danielep71/K-SFTs/milestone/5): open; 0 closed / 9 open issues.
+- [v0.3.0 - Methodology and numerical assurance](https://github.com/danielep71/K-SFTs/milestone/4): closed; 43 closed / 0 open issues.
+- [v1.0.0 - First supported release](https://github.com/danielep71/K-SFTs/milestone/5): open; 3 closed / 17 open issues.
 
 <a id="cva"></a>
 ## 🧩 K-CVA
