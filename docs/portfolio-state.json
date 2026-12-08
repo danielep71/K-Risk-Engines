@@ -132,10 +132,10 @@
       },
       {
         "number": 15,
-        "title": "v2.0.0 - Python Desktop Application and Standalone Python Engine",
+        "title": "v2.0.0 - Python Desktop Application",
         "state": "open",
-        "open_issues": 18,
-        "closed_issues": 6,
+        "open_issues": 7,
+        "closed_issues": 2,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/15"
       },
@@ -143,8 +143,8 @@
         "number": 16,
         "title": "v1.3.5 - COREP Templates",
         "state": "open",
-        "open_issues": 5,
-        "closed_issues": 6,
+        "open_issues": 0,
+        "closed_issues": 23,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/16"
       },
@@ -162,22 +162,31 @@
         "number": 18,
         "title": "v1.3.6 - Limits and Dashboard",
         "state": "open",
-        "open_issues": 11,
+        "open_issues": 10,
         "closed_issues": 0,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/18"
+      },
+      {
+        "number": 21,
+        "title": "v2.1.0 - Standalone Python Engine",
+        "state": "open",
+        "open_issues": 11,
+        "closed_issues": 0,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-SACCR/milestone/21"
       }
     ],
     "sources": [
       {
         "path": "README.md",
-        "sha256": "ad014a159d9d74e3a9d69e64171f8e3a2fbf724f1f4af682d285a498706366f1",
-        "url": "https://github.com/danielep71/K-SACCR/blob/d452b1ebd0deab908e2d103c72b00680c8064229/README.md"
+        "sha256": "efea8229d44306bb3501520482f50fb3b4d9a73adb7321c8a56c93550c6ed1d9",
+        "url": "https://github.com/danielep71/K-SACCR/blob/d10fb3d92698692aa19bf9a3bfd93b954bb23b05/README.md"
       },
       {
         "path": "docs/methodology/README.md",
-        "sha256": "7db20abf49ea028dd5e36271a645bcc39c37dc4c1cee676f3ba01881dfccf5ca",
-        "url": "https://github.com/danielep71/K-SACCR/blob/d452b1ebd0deab908e2d103c72b00680c8064229/docs/methodology/README.md"
+        "sha256": "29ed2b7c4cd106130b693139c06774c8207a068812239b27f3f0f090e823a9af",
+        "url": "https://github.com/danielep71/K-SACCR/blob/d10fb3d92698692aa19bf9a3bfd93b954bb23b05/docs/methodology/README.md"
       }
     ]
   },

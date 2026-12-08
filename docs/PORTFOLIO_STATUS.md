@@ -11,8 +11,8 @@ Version 1.3.0 is the current release: the 1.3.0 GitHub Release carries the workb
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-SACCR/blob/d452b1ebd0deab908e2d103c72b00680c8064229/README.md) — content SHA-256 `ad014a159d9d74e3a9d69e64171f8e3a2fbf724f1f4af682d285a498706366f1`
-- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/d452b1ebd0deab908e2d103c72b00680c8064229/docs/methodology/README.md) — content SHA-256 `7db20abf49ea028dd5e36271a645bcc39c37dc4c1cee676f3ba01881dfccf5ca`
+- [README.md](https://github.com/danielep71/K-SACCR/blob/d10fb3d92698692aa19bf9a3bfd93b954bb23b05/README.md) — content SHA-256 `efea8229d44306bb3501520482f50fb3b4d9a73adb7321c8a56c93550c6ed1d9`
+- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/d10fb3d92698692aa19bf9a3bfd93b954bb23b05/docs/methodology/README.md) — content SHA-256 `29ed2b7c4cd106130b693139c06774c8207a068812239b27f3f0f090e823a9af`
 - Published release: [v1.3.0](https://github.com/danielep71/K-SACCR/releases/tag/v1.3.0) (2026-11-28T07:56:39Z)
 
 ### 🏁 Milestones (tracking only)
@@ -30,10 +30,11 @@ Version 1.3.0 is the current release: the 1.3.0 GitHub Release carries the workb
 - v1.10.0 - Risk-Weighted Assets and Capital: historical snapshot recorded open; 0 closed / 2 open issues. Milestone URL no longer available as of 2026-10-27.
 - [v1.0.1 - Post release hardening](https://github.com/danielep71/K-SACCR/milestone/13): closed; 9 closed / 0 open issues.
 - [v1.0.2 - Clearing Coverage and CCP Completeness](https://github.com/danielep71/K-SACCR/milestone/14): closed; 10 closed / 0 open issues.
-- [v2.0.0 - Python Desktop Application and Standalone Python Engine](https://github.com/danielep71/K-SACCR/milestone/15): open; 6 closed / 18 open issues.
-- [v1.3.5 - COREP Templates](https://github.com/danielep71/K-SACCR/milestone/16): open; 6 closed / 5 open issues.
+- [v2.0.0 - Python Desktop Application](https://github.com/danielep71/K-SACCR/milestone/15): open; 2 closed / 7 open issues.
+- [v1.3.5 - COREP Templates](https://github.com/danielep71/K-SACCR/milestone/16): open; 23 closed / 0 open issues.
 - v1.3.1 - Dashboard and reporting: historical snapshot recorded open; 0 closed / 0 open issues. Milestone URL no longer available as of 2026-11-11.
-- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): open; 0 closed / 11 open issues.
+- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): open; 0 closed / 10 open issues.
+- [v2.1.0 - Standalone Python Engine](https://github.com/danielep71/K-SACCR/milestone/21): open; 0 closed / 11 open issues.
 
 <a id="nmd"></a>
 ## 🧩 K-IRRBB NMDs
