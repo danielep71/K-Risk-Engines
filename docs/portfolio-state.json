@@ -328,8 +328,8 @@
         "number": 3,
         "title": "v0.3.0 — Regulatory baseline and certification scope",
         "state": "open",
-        "open_issues": 1,
-        "closed_issues": 25,
+        "open_issues": 0,
+        "closed_issues": 28,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-FRTB-ASA/milestone/3"
       }
@@ -338,12 +338,12 @@
       {
         "path": "README.md",
         "sha256": "ec02d48e369fdcfc6a885eade340d3c6934648d38c021d31017e6822c08f3dc4",
-        "url": "https://github.com/danielep71/K-FRTB-ASA/blob/a76b4e2776d9a1eb58d31f8631e0641d1e6118e7/README.md"
+        "url": "https://github.com/danielep71/K-FRTB-ASA/blob/bf3b1b11dc82149a78475e0c05c086897e71ca14/README.md"
       },
       {
         "path": "docs/validation.md",
-        "sha256": "d9b38351c07343fc711f7f44dddc5cc98bc15c35544c93533252b7efaa38f88f",
-        "url": "https://github.com/danielep71/K-FRTB-ASA/blob/a76b4e2776d9a1eb58d31f8631e0641d1e6118e7/docs/validation.md"
+        "sha256": "610d90bb86876bd1528bfdfed378e820b201d4118a2fd1c0249cecf14da33faf",
+        "url": "https://github.com/danielep71/K-FRTB-ASA/blob/bf3b1b11dc82149a78475e0c05c086897e71ca14/docs/validation.md"
       }
     ]
   },
