@@ -67,15 +67,15 @@ Version 0.2.0 is a prototype of the v0.2.0 — ASA prototype milestone (issue #2
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-FRTB-ASA/blob/a76b4e2776d9a1eb58d31f8631e0641d1e6118e7/README.md) — content SHA-256 `ec02d48e369fdcfc6a885eade340d3c6934648d38c021d31017e6822c08f3dc4`
-- [docs/validation.md](https://github.com/danielep71/K-FRTB-ASA/blob/a76b4e2776d9a1eb58d31f8631e0641d1e6118e7/docs/validation.md) — content SHA-256 `d9b38351c07343fc711f7f44dddc5cc98bc15c35544c93533252b7efaa38f88f`
+- [README.md](https://github.com/danielep71/K-FRTB-ASA/blob/bf3b1b11dc82149a78475e0c05c086897e71ca14/README.md) — content SHA-256 `ec02d48e369fdcfc6a885eade340d3c6934648d38c021d31017e6822c08f3dc4`
+- [docs/validation.md](https://github.com/danielep71/K-FRTB-ASA/blob/bf3b1b11dc82149a78475e0c05c086897e71ca14/docs/validation.md) — content SHA-256 `610d90bb86876bd1528bfdfed378e820b201d4118a2fd1c0249cecf14da33faf`
 - No published stable release (drafts and prereleases excluded).
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 — Repo setup](https://github.com/danielep71/K-FRTB-ASA/milestone/1): closed; 10 closed / 0 open issues.
 - [v0.2.0 — ASA prototype](https://github.com/danielep71/K-FRTB-ASA/milestone/2): closed; 96 closed / 0 open issues.
-- [v0.3.0 — Regulatory baseline and certification scope](https://github.com/danielep71/K-FRTB-ASA/milestone/3): open; 25 closed / 1 open issues.
+- [v0.3.0 — Regulatory baseline and certification scope](https://github.com/danielep71/K-FRTB-ASA/milestone/3): open; 28 closed / 0 open issues.
 
 <a id="ssa"></a>
 ## 🧩 K-FRTB-SSA
