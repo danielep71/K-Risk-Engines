@@ -85,16 +85,16 @@ Version 0.3.0 is prepared but not published, and the workbook is a prototype. It
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-FRTB-SSA/blob/f8168db914c1537c2173352cde8e8ec2f4ab5a4d/README.md) — content SHA-256 `99d6e9e59bcc4b280160aabc8edd82ba6c96992720cbb17d48d753a9efcb300d`
-- [docs/methodology/VALIDATION_PLAN.md](https://github.com/danielep71/K-FRTB-SSA/blob/f8168db914c1537c2173352cde8e8ec2f4ab5a4d/docs/methodology/VALIDATION_PLAN.md) — content SHA-256 `5031944a2cf14fd10e2213d4ef23b75938d08e8dec776549db77f3ff5124f03b`
-- No published stable release (drafts and prereleases excluded).
+- [README.md](https://github.com/danielep71/K-FRTB-SSA/blob/5265a96743c045dd6939e226adf6754aed9b440d/README.md) — content SHA-256 `99d6e9e59bcc4b280160aabc8edd82ba6c96992720cbb17d48d753a9efcb300d`
+- [docs/methodology/VALIDATION_PLAN.md](https://github.com/danielep71/K-FRTB-SSA/blob/5265a96743c045dd6939e226adf6754aed9b440d/docs/methodology/VALIDATION_PLAN.md) — content SHA-256 `5031944a2cf14fd10e2213d4ef23b75938d08e8dec776549db77f3ff5124f03b`
+- Published release: [v0.3.0](https://github.com/danielep71/K-FRTB-SSA/releases/tag/v0.3.0) (2026-12-12T22:56:55Z)
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 - Initial setup](https://github.com/danielep71/K-FRTB-SSA/milestone/1): closed; 8 closed / 0 open issues.
 - [v0.2.0 - Prototype setup](https://github.com/danielep71/K-FRTB-SSA/milestone/2): closed; 27 closed / 0 open issues.
-- [v0.3.0 - CRR regime](https://github.com/danielep71/K-FRTB-SSA/milestone/3): open; 38 closed / 0 open issues.
-- [v0.4.0 - TBD](https://github.com/danielep71/K-FRTB-SSA/milestone/4): open; 0 closed / 3 open issues.
+- [v0.3.0 - CRR regime](https://github.com/danielep71/K-FRTB-SSA/milestone/3): closed; 38 closed / 0 open issues.
+- [v0.4.0 - TBD](https://github.com/danielep71/K-FRTB-SSA/milestone/4): open; 2 closed / 9 open issues.
 
 <a id="prepayment"></a>
 ## 🧩 K-IRRBB Prepayment Models

@@ -365,7 +365,12 @@
     "id": "ssa",
     "repo": "danielep71/K-FRTB-SSA",
     "status": "Version 0.3.0 is prepared but not published, and the workbook is a prototype. Its tag and GitHub Release do not exist yet. I have compiled and run it in Excel on one host, Excel 16.0 build 20527, 64-bit, on Windows 11, at commit 2a195ee; the tested environments list it with its evidence. No release has been certified in Excel yet. The Basel rules are checked against the values MAR40 and the Basel Committee publish; the CRR regime is implemented but not validated, because I found no published worked example and no independent implementation to compare it with. Do not use a result for regulatory reporting, and do not read it as a statement of compliance with the Basel Framework or the CRR (what has been checked).",
-    "release": null,
+    "release": {
+      "tag": "v0.3.0",
+      "url": "https://github.com/danielep71/K-FRTB-SSA/releases/tag/v0.3.0",
+      "published_at": "2026-12-12T22:56:55Z",
+      "notes_sha256": "30722bf1470396b29a0c3169aec746ec64e43879e1ce6240847df998cd53bfa9"
+    },
     "milestones": [
       {
         "number": 1,
@@ -388,18 +393,18 @@
       {
         "number": 3,
         "title": "v0.3.0 - CRR regime",
-        "state": "open",
+        "state": "closed",
         "open_issues": 0,
         "closed_issues": 38,
-        "closed_at": null,
+        "closed_at": "2026-12-12T22:50:55Z",
         "html_url": "https://github.com/danielep71/K-FRTB-SSA/milestone/3"
       },
       {
         "number": 4,
         "title": "v0.4.0 - TBD",
         "state": "open",
-        "open_issues": 3,
-        "closed_issues": 0,
+        "open_issues": 9,
+        "closed_issues": 2,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-FRTB-SSA/milestone/4"
       }
@@ -408,12 +413,12 @@
       {
         "path": "README.md",
         "sha256": "99d6e9e59bcc4b280160aabc8edd82ba6c96992720cbb17d48d753a9efcb300d",
-        "url": "https://github.com/danielep71/K-FRTB-SSA/blob/f8168db914c1537c2173352cde8e8ec2f4ab5a4d/README.md"
+        "url": "https://github.com/danielep71/K-FRTB-SSA/blob/5265a96743c045dd6939e226adf6754aed9b440d/README.md"
       },
       {
         "path": "docs/methodology/VALIDATION_PLAN.md",
         "sha256": "5031944a2cf14fd10e2213d4ef23b75938d08e8dec776549db77f3ff5124f03b",
-        "url": "https://github.com/danielep71/K-FRTB-SSA/blob/f8168db914c1537c2173352cde8e8ec2f4ab5a4d/docs/methodology/VALIDATION_PLAN.md"
+        "url": "https://github.com/danielep71/K-FRTB-SSA/blob/5265a96743c045dd6939e226adf6754aed9b440d/docs/methodology/VALIDATION_PLAN.md"
       }
     ]
   },
