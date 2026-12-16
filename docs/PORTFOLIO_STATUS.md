@@ -63,53 +63,61 @@ v0.3.0 - Decay model (in progress). v0.2.0, released on 2026-12-10 (tag v0.2.0),
 <a id="frtb"></a>
 ## 🧩 K-FRTB-SA
 
-Version 0.2.0 is a prototype of the v0.2.0 — ASA prototype milestone (issue #20). It implements the Basel standardized approach (MAR21-MAR23) in Excel VBA with parameters checked against the BIS text, and every output is reconciled with an independent Python reference. Five desktop Excel sessions are recorded, on one host: a run on 323260b (evidence) and the unattended check tools\Check-FRTB-Excel.cmd (#274) on 1badef1, 21 of 21 PASS (evidence), and on 308cbc6, 24 of 24 PASS with the formatting review of every sheet (#206) (evidence), and on 27eb55a, 25 of 25 PASS with the data validation of the input and parameter sheets (#348, evidence), and on a7fa207, 27 of 27 PASS with the start sheet, the navigation bar and the protection of the sheets (#347, #349, evidence), and on 15bcf82, 27 of 28 PASS with the dark navigation bar and the catalogue of the 52 regression items; the failed check found that Reset parameters removed the duplicate-key rule (#350, fixed in #368, evidence), and on 6777292, 28 of 28 PASS after every VBA module was reformatted in the house style and the launchers were added (#374, #386, evidence), and on 6b10581, 33 of 33 PASS with the ribbon stage, the realigned sheet frame and the sheets protected for the interface only (#353, #398-#405, evidence), and on 425b49a, 35 of 35 PASS with the header notes, the codes of the findings and the ribbon tab in every build (#346, #411-#415, evidence), and on bc73dd9, 35 of 35 PASS with the faster notes and bars, the build that makes a new workbook from the template and the synchronization that refuses a workbook open elsewhere (#425, #427, #428, evidence). The long-term platform decision is open (scope), and no result is validated for regulatory use (validation).
+Version 0.3.0 is a prototype, and the first tagged version, v0.3.0. It closes the v0.3.0 milestone (closeout, #448). It implements the standardized approach for market risk in Excel VBA, and every output is reconciled with an independent Python reference. The tagged version follows Basel MAR21-MAR23, with parameters checked against the BIS text; since #472 the development version follows the EU CRR3, with parameters checked against the CRR text (differences). Desktop Excel runs are recorded on one host, from the first run on 323260b (evidence) to the unattended check tools\Check-FRTB-Excel.cmd (#274), whose full run on bf3b1b1 passed 37 of 37 (run). The last recorded check is on 10734ba, 37 of 37, the first of the EU CRR3 engine (#472, #487) (evidence). The one before, on 92f6bc1, is the last of the Basel MAR21-MAR23 engine (evidence); the closeout lists the earlier ones. The next milestone is v0.4.0 — Calculation engine completion, starting with the benchmarks against independent implementations. v1.0 will certify the Excel/VBA workbook on the EU CRR3 profile, with securitizations included since #537: those not in the correlation trading portfolio since #538, those in it since #539, their default risk since #540 (scope); the engine follows the CRR since #472, the Excel check of that engine is recorded on 10734ba (#487), and no result is validated for regulatory use (validation).
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-FRTB-ASA/blob/bf3b1b11dc82149a78475e0c05c086897e71ca14/README.md) — content SHA-256 `ec02d48e369fdcfc6a885eade340d3c6934648d38c021d31017e6822c08f3dc4`
-- [docs/validation.md](https://github.com/danielep71/K-FRTB-ASA/blob/bf3b1b11dc82149a78475e0c05c086897e71ca14/docs/validation.md) — content SHA-256 `610d90bb86876bd1528bfdfed378e820b201d4118a2fd1c0249cecf14da33faf`
+- [README.md](https://github.com/danielep71/K-FRTB-ASA/blob/b5186f0c62694df2d2ff0d1bed477f9b68dbc827/README.md) — content SHA-256 `eeb0ded48d1ef4c2a1b9c86dadaf30e65986e9036a9d8c457626120209e56e35`
+- [docs/validation.md](https://github.com/danielep71/K-FRTB-ASA/blob/b5186f0c62694df2d2ff0d1bed477f9b68dbc827/docs/validation.md) — content SHA-256 `df5260c33f8ec57b226aef88bd1ea6bdbb88bd4e0dadf5e8b01ef5394b144f0c`
 - No published stable release (drafts and prereleases excluded).
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 — Repo setup](https://github.com/danielep71/K-FRTB-ASA/milestone/1): closed; 10 closed / 0 open issues.
 - [v0.2.0 — ASA prototype](https://github.com/danielep71/K-FRTB-ASA/milestone/2): closed; 96 closed / 0 open issues.
-- [v0.3.0 — Regulatory baseline and certification scope](https://github.com/danielep71/K-FRTB-ASA/milestone/3): open; 28 closed / 0 open issues.
+- [v0.3.0 — Regulatory baseline and certification scope](https://github.com/danielep71/K-FRTB-ASA/milestone/3): closed; 30 closed / 0 open issues.
+- [v0.4.0 — Calculation engine completion](https://github.com/danielep71/K-FRTB-ASA/milestone/5): open; 27 closed / 5 open issues.
+- [v1.0.0 — First certified release](https://github.com/danielep71/K-FRTB-ASA/milestone/6): open; 0 closed / 0 open issues.
+- [v0.5.0 — Workbook and user workflow](https://github.com/danielep71/K-FRTB-ASA/milestone/7): open; 4 closed / 6 open issues.
+- [v0.6.0 — Independent validation](https://github.com/danielep71/K-FRTB-ASA/milestone/8): open; 0 closed / 0 open issues.
+- [v0.7.0 — Operational hardening](https://github.com/danielep71/K-FRTB-ASA/milestone/9): open; 0 closed / 1 open issues.
+- [v0.9.0 — Release candidate and certification dossier](https://github.com/danielep71/K-FRTB-ASA/milestone/10): open; 0 closed / 0 open issues.
+- [v0.8.0 — COREP reporting templates](https://github.com/danielep71/K-FRTB-ASA/milestone/11): open; 1 closed / 7 open issues.
 
 <a id="ssa"></a>
 ## 🧩 K-FRTB-SSA
 
-Version 0.3.0 is prepared but not published, and the workbook is a prototype. Its tag and GitHub Release do not exist yet. I have compiled and run it in Excel on one host, Excel 16.0 build 20527, 64-bit, on Windows 11, at commit 2a195ee; the tested environments list it with its evidence. No release has been certified in Excel yet. The Basel rules are checked against the values MAR40 and the Basel Committee publish; the CRR regime is implemented but not validated, because I found no published worked example and no independent implementation to compare it with. Do not use a result for regulatory reporting, and do not read it as a statement of compliance with the Basel Framework or the CRR (what has been checked).
+Version 0.3.0 is published, and the workbook is a prototype. Its GitHub Release holds the source bundle and the production workbook. I have compiled and run it in Excel on one host, Excel 16.0 build 20527, 64-bit, on Windows 11: at commit 2a195ee, which the tested environments list with its evidence, and at f8168db, the commit of the release, which its certification records. No other host has been run. The Basel rules are checked against the values MAR40 and the Basel Committee publish; the CRR regime is implemented but not validated, because I found no published worked example and no independent implementation to compare it with. Do not use a result for regulatory reporting, and do not read it as a statement of compliance with the Basel Framework or the CRR (what has been checked).
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-FRTB-SSA/blob/f8168db914c1537c2173352cde8e8ec2f4ab5a4d/README.md) — content SHA-256 `99d6e9e59bcc4b280160aabc8edd82ba6c96992720cbb17d48d753a9efcb300d`
-- [docs/methodology/VALIDATION_PLAN.md](https://github.com/danielep71/K-FRTB-SSA/blob/f8168db914c1537c2173352cde8e8ec2f4ab5a4d/docs/methodology/VALIDATION_PLAN.md) — content SHA-256 `5031944a2cf14fd10e2213d4ef23b75938d08e8dec776549db77f3ff5124f03b`
-- No published stable release (drafts and prereleases excluded).
+- [README.md](https://github.com/danielep71/K-FRTB-SSA/blob/8963e17fd43bd345a2df489b1b0622a33a1d8117/README.md) — content SHA-256 `0a88e52ea2d768527a98a338126054fcd526b3c0d3901e8bc3ed9b35b6aefaef`
+- [docs/methodology/VALIDATION_PLAN.md](https://github.com/danielep71/K-FRTB-SSA/blob/8963e17fd43bd345a2df489b1b0622a33a1d8117/docs/methodology/VALIDATION_PLAN.md) — content SHA-256 `7c505ac74127235aaf97bbc7e438828b573fca53150b4c75d6aa0a9c295aa2e3`
+- Published release: [v0.3.0](https://github.com/danielep71/K-FRTB-SSA/releases/tag/v0.3.0) (2026-12-12T22:56:55Z)
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 - Initial setup](https://github.com/danielep71/K-FRTB-SSA/milestone/1): closed; 8 closed / 0 open issues.
 - [v0.2.0 - Prototype setup](https://github.com/danielep71/K-FRTB-SSA/milestone/2): closed; 27 closed / 0 open issues.
-- [v0.3.0 - CRR regime](https://github.com/danielep71/K-FRTB-SSA/milestone/3): open; 38 closed / 0 open issues.
-- [v0.4.0 - TBD](https://github.com/danielep71/K-FRTB-SSA/milestone/4): open; 0 closed / 3 open issues.
+- [v0.3.0 - CRR regime](https://github.com/danielep71/K-FRTB-SSA/milestone/3): closed; 38 closed / 0 open issues.
+- [v0.4.0 - TBD](https://github.com/danielep71/K-FRTB-SSA/milestone/4): open; 5 closed / 8 open issues.
 
 <a id="prepayment"></a>
 ## 🧩 K-IRRBB Prepayment Models
 
-Current status: prototype development. Repository setup (v0.1.0) closed on 2026-10-21; prototype setup (v0.2.0) is open. Committed source includes workbook build/export tooling, SMM/CPR conversions, a VBA importer with its facade and workbook adapter, and a 16-case VBA harness. All twelve DATA cases have independent Python references that run offline. No Windows Excel build, compilation or execution is established; calibration, projections, EVE and gap calculations remain unimplemented. No workbook or validated model output has been released.
+Current status: prototype development. Repository setup (v0.1.0) closed on 2026-10-21 and prototype setup (v0.2.0) on 2026-12-11; workbook and GUI (v0.3.0) is open. Committed source includes workbook build/export tooling and a one-step Excel evidence runner, SMM/CPR conversions, a VBA importer with its facade and workbook adapter, WB_ClearOutputs, a 17-case VBA harness and a facade example. Every registered case has an independent Python reference that runs offline. The VBA compiles and passes its harness on Windows Excel 64-bit (latest Excel evidence: record of 78bd8aa); calibration, projections, EVE and gap calculations are not yet implemented in VBA. No workbook or validated model output has been released.
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-IRRBB-Prepayment_Models/blob/efffd119102c4a282b690052022f1365d291f5a8/README.md) — content SHA-256 `61e66f846a4fd34634752ce3fa031379387d2b57b9fda957c4f78a0dbc5cc5c7`
-- [docs/Milestones/v0.1.0.md](https://github.com/danielep71/K-IRRBB-Prepayment_Models/blob/efffd119102c4a282b690052022f1365d291f5a8/docs/Milestones/v0.1.0.md) — content SHA-256 `0b459ecb6ea11faf76f692d2ac3ed01e11219ab892cee1d30b7c714621eae9de`
+- [README.md](https://github.com/danielep71/K-IRRBB-Prepayment_Models/blob/b37b74d998aa5b9ab1c762d14e63939af8e35cb3/README.md) — content SHA-256 `4391f933d8d055daee682067bc2f7096bb73161a9e3e81046992fa3d81d28a19`
+- [docs/Milestones/v0.1.0.md](https://github.com/danielep71/K-IRRBB-Prepayment_Models/blob/b37b74d998aa5b9ab1c762d14e63939af8e35cb3/docs/Milestones/v0.1.0.md) — content SHA-256 `0b459ecb6ea11faf76f692d2ac3ed01e11219ab892cee1d30b7c714621eae9de`
 - No published stable release (drafts and prereleases excluded).
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 - Repo setup](https://github.com/danielep71/K-IRRBB-Prepayment_Models/milestone/1): closed; 17 closed / 0 open issues.
-- [v0.2.0 - Prototype setup](https://github.com/danielep71/K-IRRBB-Prepayment_Models/milestone/2): open; 29 closed / 7 open issues.
+- [v0.2.0 - Prototype setup](https://github.com/danielep71/K-IRRBB-Prepayment_Models/milestone/2): closed; 59 closed / 0 open issues.
+- [v0.3.0 - Workbook and GUI](https://github.com/danielep71/K-IRRBB-Prepayment_Models/milestone/3): open; 0 closed / 7 open issues.
 
 <a id="sfts"></a>
 ## 🧩 K-SFTs
@@ -153,14 +161,14 @@ Prototype. A prototype workbook of the EU profile is in the repository: it calcu
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-LCR/blob/7d01f8889499f2f47d8264877c9c222b5646d479/README.md) — content SHA-256 `9e9c634c1ad21da78e60e0d6a250f17fd0f3b0e5336cdae8c16ad874d9cdf99e`
-- [docs/DECISIONS.md](https://github.com/danielep71/K-LCR/blob/7d01f8889499f2f47d8264877c9c222b5646d479/docs/DECISIONS.md) — content SHA-256 `935d42456d4d2d9da0e10ca699d31bf0b8b1e6b732244e2c20148839decdad21`
+- [README.md](https://github.com/danielep71/K-LCR/blob/293c6fac60953a92904acb5d17cecc3d9ba73911/README.md) — content SHA-256 `5334a17533c2bc93705d4ca5d26f16e85c8b9fd800f74cdb5adaeebaf56121f2`
+- [docs/DECISIONS.md](https://github.com/danielep71/K-LCR/blob/293c6fac60953a92904acb5d17cecc3d9ba73911/docs/DECISIONS.md) — content SHA-256 `1079046b22444da0120bb2e132c9b6bea332151408e0cd07a19645ca767a8fae`
 - No published stable release (drafts and prereleases excluded).
 
 ### 🏁 Milestones (tracking only)
 
-- [v0.1.0 - Repo setup](https://github.com/danielep71/K-LCR/milestone/1): open; 59 closed / 0 open issues.
-- [v0.2.0 - Prototype setup](https://github.com/danielep71/K-LCR/milestone/2): open; 17 closed / 3 open issues.
+- [v0.1.0 - Repo setup](https://github.com/danielep71/K-LCR/milestone/1): closed; 59 closed / 0 open issues.
+- [v0.2.0 - Prototype setup](https://github.com/danielep71/K-LCR/milestone/2): open; 25 closed / 2 open issues.
 
 <a id="nsfr"></a>
 ## 🧩 K-NSFR
