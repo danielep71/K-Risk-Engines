@@ -49,6 +49,7 @@ nav:
       - Overview: domains/irrbb.md
       - K-IRRBB NMDs: engines/nmd/index.md
       - K-IRRBB Prepayment Models: engines/prepayment/index.md
+      - At a glance: reference/irrbb-at-a-glance.md
   - Liquidity:
       - Overview: domains/liquidity.md
       - K-LCR: engines/lcr/index.md
