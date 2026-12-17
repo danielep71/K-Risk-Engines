@@ -12,12 +12,12 @@ class PortalTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / 'engines/frtb').mkdir(parents=True)
-            (root / 'engines/frtb/index.md').write_text('# K-FRTB-ASA\n\nText\n')
-            projects = [{'id': 'frtb', 'name': 'K-FRTB-SA', 'repo': 'danielep71/K-FRTB-ASA'}]
-            nav = [{'Market Risk': [{'K-FRTB-ASA': 'engines/frtb/index.md'}]}]
-            self.assertEqual(len(name_errors(root, projects, nav)), 2)
             (root / 'engines/frtb/index.md').write_text('# K-FRTB-SA\n\nText\n')
+            projects = [{'id': 'frtb', 'name': 'K-FRTB-ASA', 'repo': 'danielep71/K-FRTB-ASA'}]
             nav = [{'Market Risk': [{'K-FRTB-SA': 'engines/frtb/index.md'}]}]
+            self.assertEqual(len(name_errors(root, projects, nav)), 2)
+            (root / 'engines/frtb/index.md').write_text('# K-FRTB-ASA\n\nText\n')
+            nav = [{'Market Risk': [{'K-FRTB-ASA': 'engines/frtb/index.md'}]}]
             self.assertEqual(name_errors(root, projects, nav), [])
 
     def test_topic_titles_in_sentences_keep_the_excel_capital(self):

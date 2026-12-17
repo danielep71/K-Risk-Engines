@@ -61,7 +61,7 @@ v0.3.0 - Decay model (in progress). v0.2.0, released on 2026-12-10 (tag v0.2.0),
 - [v1.0.0 - First validated NMD application](https://github.com/danielep71/K-IRRBB-NMDs/milestone/10): open; 0 closed / 0 open issues.
 
 <a id="frtb"></a>
-## 🧩 K-FRTB-SA
+## 🧩 K-FRTB-ASA
 
 Version 0.3.0 is a prototype, and the first tagged version, v0.3.0. It closes the v0.3.0 milestone (closeout, #448). It implements the standardized approach for market risk in Excel VBA, and every output is reconciled with an independent Python reference. The tagged version follows Basel MAR21-MAR23, with parameters checked against the BIS text; since #472 the development version follows the EU CRR3, with parameters checked against the CRR text (differences). Desktop Excel runs are recorded on one host, from the first run on 323260b (evidence) to the unattended check tools\Check-FRTB-Excel.cmd (#274), whose full run on bf3b1b1 passed 37 of 37 (run). The last recorded check is on 10734ba, 37 of 37, the first of the EU CRR3 engine (#472, #487) (evidence). The one before, on 92f6bc1, is the last of the Basel MAR21-MAR23 engine (evidence); the closeout lists the earlier ones. The next milestone is v0.4.0 — Calculation engine completion, starting with the benchmarks against independent implementations. v1.0 will certify the Excel/VBA workbook on the EU CRR3 profile, with securitizations included since #537: those not in the correlation trading portfolio since #538, those in it since #539, their default risk since #540 (scope); the engine follows the CRR since #472, the Excel check of that engine is recorded on 10734ba (#487), and no result is validated for regulatory use (validation).
 

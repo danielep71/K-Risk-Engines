@@ -44,7 +44,7 @@ function draw() {
   const X0=600, CW=318, TX=964, TW=772, RY=[34,248,462,676], RH=184, G=18;
   const rows=[
    ['COUNTERPARTY','CREDIT RISK',[['K-SACCR','Derivatives exposure','saccr'],['K-SFTs','Securities financing','sfts']]],
-   ['MARKET RISK','',[['K-FRTB-SA','Standardised approach','frtb'],['K-FRTB-SSA','Simplified approach','ssa'],['K-CVA','CVA risk','cva']]],
+   ['MARKET RISK','',[['K-FRTB-ASA','Standardised approach','frtb'],['K-FRTB-SSA','Simplified approach','ssa'],['K-CVA','CVA risk','cva']]],
    ['IRRBB','',[['K-IRRBB NMDs','Non-maturity deposits','nmd'],['K-IRRBB Prepayment','Loan prepayments','prep']]],
    ['LIQUIDITY RISK','',[['K-LCR','Liquidity Coverage Ratio','lcr'],['K-NSFR','Net Stable Funding Ratio','nsfr']]]];
   function icon(k,x,y,w,h){ // area x,y,w,h
