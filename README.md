@@ -231,7 +231,7 @@ Agreement with a benchmark supports a review; it does not by itself establish mo
 
 ## 🗺️ Portfolio direction
 
-Develop each project on its own validation evidence, with an explicit modelling scope and validation plan, and maintain consistent presentation and documentation across the collection. K-SACCR, K-IRRBB NMDs, K-FRTB-SSA and K-SFTs have published releases; K-FRTB-ASA, K-IRRBB Prepayment Models and K-LCR are prototypes without a published stable release; K-CVA and K-NSFR are still at repository setup. The current status of each project is in the portfolio table above; detailed milestones remain in each model repository.
+Develop each project on its own validation evidence, with an explicit modelling scope and validation plan, and maintain consistent presentation and documentation across the collection. K-SACCR, K-IRRBB NMDs, K-FRTB-ASA, K-FRTB-SSA and K-SFTs have published releases; K-IRRBB Prepayment Models and K-LCR are prototypes without a published stable release; K-CVA and K-NSFR are still at repository setup. The current status of each project is in the portfolio table above; detailed milestones remain in each model repository.
 
 ---
 
