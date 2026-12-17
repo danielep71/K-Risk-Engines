@@ -23,7 +23,7 @@
     {
       "id": "frtb",
       "repo": "danielep71/K-FRTB-ASA",
-      "name": "K-FRTB-SA",
+      "name": "K-FRTB-ASA",
       "purpose": "Standardised market-risk aggregation",
       "selector": "important",
       "evidence": [

@@ -37,7 +37,7 @@ A single entry point to independent financial risk models and calculation engine
 
 <br>
 
-![K-Risk Engines: K-SACCR, K-SFTs, K-FRTB-SA, K-FRTB-SSA, K-CVA, K-IRRBB NMDs, K-IRRBB Prepayment Models, K-LCR and K-NSFR](assets/K-Risk-Engines-social-preview-v4.jpg)
+![K-Risk Engines: K-SACCR, K-SFTs, K-FRTB-ASA, K-FRTB-SSA, K-CVA, K-IRRBB NMDs, K-IRRBB Prepayment Models, K-LCR and K-NSFR](assets/K-Risk-Engines-social-preview-v4.jpg)
 
 </div>
 
@@ -50,7 +50,7 @@ A single entry point to independent financial risk models and calculation engine
 | --- | --- | --- | --- |
 | [K-SACCR](https://github.com/danielep71/K-SACCR) | SA-CCR calculation and reconciliation | Version 1.3.5 is the current release: the 1.3.5 GitHub Release carries the workbook and the user manual. Latest published release: v1.3.5. [Full status and caveats](docs/PORTFOLIO_STATUS.md#saccr) | [v1.3.5 - COREP Templates](https://github.com/danielep71/K-SACCR/milestone/16) (2026-12-08) |
 | [K-IRRBB NMDs](https://github.com/danielep71/K-IRRBB-NMDs) | Non-maturity deposit behavioural modelling | v0.3.0 - Decay model (in progress). Latest published release: v0.2.0. [Full status and caveats](docs/PORTFOLIO_STATUS.md#nmd) | [v0.2.0 - Workbook, data and Excel tests](https://github.com/danielep71/K-IRRBB-NMDs/milestone/2) (2026-12-10) |
-| [K-FRTB-SA](https://github.com/danielep71/K-FRTB-ASA) | Standardised market-risk aggregation | Version 0.3.0 is a prototype, and the first tagged version, v0.3.0. No published stable release. [Full status and caveats](docs/PORTFOLIO_STATUS.md#frtb) | [v0.3.0 — Regulatory baseline and certification scope](https://github.com/danielep71/K-FRTB-ASA/milestone/3) (2026-12-11) |
+| [K-FRTB-ASA](https://github.com/danielep71/K-FRTB-ASA) | Standardised market-risk aggregation | Version 0.3.0 is a prototype, and the first tagged version, v0.3.0. No published stable release. [Full status and caveats](docs/PORTFOLIO_STATUS.md#frtb) | [v0.3.0 — Regulatory baseline and certification scope](https://github.com/danielep71/K-FRTB-ASA/milestone/3) (2026-12-11) |
 | [K-FRTB-SSA](https://github.com/danielep71/K-FRTB-SSA) | Simplified standardised market-risk capital (MAR40) | Version 0.3.0 is published, and the workbook is a prototype. Latest published release: v0.3.0. [Full status and caveats](docs/PORTFOLIO_STATUS.md#ssa) | [v0.3.0 - CRR regime](https://github.com/danielep71/K-FRTB-SSA/milestone/3) (2026-12-12) |
 | [K-IRRBB Prepayment Models](https://github.com/danielep71/K-IRRBB-Prepayment_Models) | Behavioural loan prepayment modelling | Current status: prototype development. No published stable release. [Full status and caveats](docs/PORTFOLIO_STATUS.md#prepayment) | [v0.2.0 - Prototype setup](https://github.com/danielep71/K-IRRBB-Prepayment_Models/milestone/2) (2026-12-11) |
 | [K-SFTs](https://github.com/danielep71/K-SFTs) | Counterparty credit risk for securities financing transactions | Status: working prototype, not a validated method. Latest published release: v0.2.0. [Full status and caveats](docs/PORTFOLIO_STATUS.md#sfts) | [v0.3.0 - Methodology and numerical assurance](https://github.com/danielep71/K-SFTs/milestone/4) (2026-12-06) |
@@ -89,7 +89,7 @@ and status, summarised in the table above.
 ### 📉 Market risk and CVA risk
 
 Market risk and CVA risk are two separate capital requirements, each with its
-own approaches. [K-FRTB-SA](https://github.com/danielep71/K-FRTB-ASA) addresses
+own approaches. [K-FRTB-ASA](https://github.com/danielep71/K-FRTB-ASA) addresses
 the standardised approach for market risk and [K-FRTB-SSA](https://github.com/danielep71/K-FRTB-SSA)
 its simplified standardised approach (MAR40) for eligible banks; [K-CVA](https://github.com/danielep71/K-CVA) addresses CVA risk. The method map below shows both frameworks and
 the earlier Basel rules they replace, without project names; it does not draw
@@ -100,7 +100,7 @@ the simplified standardised approach.
 [Editable SVG](assets/Market_risk_framework.svg) · [High-resolution PNG](assets/Market_risk_framework.png)
 
 It is a method map: it does not certify implemented functionality or the scope
-of K-FRTB-SA, K-FRTB-SSA or K-CVA.
+of K-FRTB-ASA, K-FRTB-SSA or K-CVA.
 
 <a id="irrbb-framework"></a>
 
@@ -144,7 +144,7 @@ of K-LCR or K-NSFR.
 
 Project websites: [K-SACCR](https://danielep71.github.io/K-SACCR/) ·
 [K-SFTs](https://danielep71.github.io/K-SFTs/) ·
-[K-FRTB-SA](https://danielep71.github.io/K-FRTB-ASA/) ·
+[K-FRTB-ASA](https://danielep71.github.io/K-FRTB-ASA/) ·
 [K-FRTB-SSA](https://danielep71.github.io/K-FRTB-SSA/) ·
 [K-LCR](https://danielep71.github.io/K-LCR/).
 
@@ -152,7 +152,7 @@ The static landing page is `index.html`; images and styles live in [`assets/`](a
 It presents the portfolio by risk category (Counterparty Credit Risk, Market
 Risk, IRRBB and Liquidity Risk), with a framework diagram for each category
 and a status card for each project. A card links only
-to the project's website where it has one (K-SACCR, K-SFTs, K-FRTB-SA, K-FRTB-SSA, K-LCR),
+to the project's website where it has one (K-SACCR, K-SFTs, K-FRTB-ASA, K-FRTB-SSA, K-LCR),
 otherwise to its repository and documentation; detailed documentation and
 diagrams stay in each project's repository. The landing page needs no build
 step or application dependencies.
@@ -231,7 +231,7 @@ Agreement with a benchmark supports a review; it does not by itself establish mo
 
 ## 🗺️ Portfolio direction
 
-Develop each project on its own validation evidence, with an explicit modelling scope and validation plan, and maintain consistent presentation and documentation across the collection. K-SACCR, K-IRRBB NMDs, K-FRTB-SSA and K-SFTs have published releases; K-FRTB-SA, K-IRRBB Prepayment Models and K-LCR are prototypes without a published stable release; K-CVA and K-NSFR are still at repository setup. The current status of each project is in the portfolio table above; detailed milestones remain in each model repository.
+Develop each project on its own validation evidence, with an explicit modelling scope and validation plan, and maintain consistent presentation and documentation across the collection. K-SACCR, K-IRRBB NMDs, K-FRTB-SSA and K-SFTs have published releases; K-FRTB-ASA, K-IRRBB Prepayment Models and K-LCR are prototypes without a published stable release; K-CVA and K-NSFR are still at repository setup. The current status of each project is in the portfolio table above; detailed milestones remain in each model repository.
 
 ---
 

@@ -42,7 +42,7 @@ nav:
       - At a glance: reference/ccr-at-a-glance.md
   - Market Risk:
       - Overview: domains/market-risk.md
-      - K-FRTB-SA: engines/frtb/index.md
+      - K-FRTB-ASA: engines/frtb/index.md
       - K-FRTB-SSA: engines/ssa/index.md
       - K-CVA: engines/cva/index.md
       - At a glance: reference/market-risk-at-a-glance.md
