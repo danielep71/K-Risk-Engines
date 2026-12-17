@@ -63,24 +63,24 @@ v0.3.0 - Decay model (in progress). v0.2.0, released on 2026-12-10 (tag v0.2.0),
 <a id="frtb"></a>
 ## 🧩 K-FRTB-ASA
 
-Version 0.3.0 is a prototype, and the first tagged version, v0.3.0. It closes the v0.3.0 milestone (closeout, #448). It implements the standardized approach for market risk in Excel VBA, and every output is reconciled with an independent Python reference. The tagged version follows Basel MAR21-MAR23, with parameters checked against the BIS text; since #472 the development version follows the EU CRR3, with parameters checked against the CRR text (differences). Desktop Excel runs are recorded on one host, from the first run on 323260b (evidence) to the unattended check tools\Check-FRTB-Excel.cmd (#274), whose full run on bf3b1b1 passed 37 of 37 (run). The last recorded check is on 10734ba, 37 of 37, the first of the EU CRR3 engine (#472, #487) (evidence). The one before, on 92f6bc1, is the last of the Basel MAR21-MAR23 engine (evidence); the closeout lists the earlier ones. The next milestone is v0.4.0 — Calculation engine completion, starting with the benchmarks against independent implementations. v1.0 will certify the Excel/VBA workbook on the EU CRR3 profile, with securitizations included since #537: those not in the correlation trading portfolio since #538, those in it since #539, their default risk since #540 (scope); the engine follows the CRR since #472, the Excel check of that engine is recorded on 10734ba (#487), and no result is validated for regulatory use (validation).
+Version 0.4.0 is a prototype, tagged v0.4.0. It closes the v0.4.0 — Calculation engine completion milestone with its exit condition reached (closeout, #586). It implements the standardized approach for market risk of the EU CRR3 in Excel VBA, with parameters checked against the CRR text (differences from Basel), and every output is reconciled with an independent Python reference. The first tagged version, v0.3.0, follows Basel MAR21-MAR23 (closeout, #448). v1.0 will certify the Excel/VBA workbook on the EU CRR3 profile, with securitizations included since #537 (#538, #539, #540) and the COREP reporting templates (#548) (scope). Desktop Excel runs are recorded on one host, from the first run on 323260b (evidence) to the unattended check tools\Check-FRTB-Excel.cmd (#274). The last recorded check is on b5186f0 of main, 37 of 37, with the securitizations and the CSV staging sheets (#564) (evidence); the v0.4.0 closeout lists the checks of the milestone, and the tag records the full check of its own commit. No result is validated for regulatory use (validation).
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-FRTB-ASA/blob/b5186f0c62694df2d2ff0d1bed477f9b68dbc827/README.md) — content SHA-256 `eeb0ded48d1ef4c2a1b9c86dadaf30e65986e9036a9d8c457626120209e56e35`
-- [docs/validation.md](https://github.com/danielep71/K-FRTB-ASA/blob/b5186f0c62694df2d2ff0d1bed477f9b68dbc827/docs/validation.md) — content SHA-256 `df5260c33f8ec57b226aef88bd1ea6bdbb88bd4e0dadf5e8b01ef5394b144f0c`
-- No published stable release (drafts and prereleases excluded).
+- [README.md](https://github.com/danielep71/K-FRTB-ASA/blob/1a081bfb27f5a614e5687504af9f8dbe85707439/README.md) — content SHA-256 `4db1af856d3dec4f46268e6d29f732ae0b7a3dcce13705ca967f6b2c57704b1d`
+- [docs/validation.md](https://github.com/danielep71/K-FRTB-ASA/blob/1a081bfb27f5a614e5687504af9f8dbe85707439/docs/validation.md) — content SHA-256 `eaa413881c0a780ce48143f4290b5fbab0c03a636bae7a9af9a4cc1da77a9968`
+- Published release: [v0.4.0](https://github.com/danielep71/K-FRTB-ASA/releases/tag/v0.4.0) (2026-12-17T20:13:33Z)
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 — Repo setup](https://github.com/danielep71/K-FRTB-ASA/milestone/1): closed; 10 closed / 0 open issues.
 - [v0.2.0 — ASA prototype](https://github.com/danielep71/K-FRTB-ASA/milestone/2): closed; 96 closed / 0 open issues.
 - [v0.3.0 — Regulatory baseline and certification scope](https://github.com/danielep71/K-FRTB-ASA/milestone/3): closed; 30 closed / 0 open issues.
-- [v0.4.0 — Calculation engine completion](https://github.com/danielep71/K-FRTB-ASA/milestone/5): open; 27 closed / 5 open issues.
+- [v0.4.0 — Calculation engine completion](https://github.com/danielep71/K-FRTB-ASA/milestone/5): closed; 35 closed / 0 open issues.
 - [v1.0.0 — First certified release](https://github.com/danielep71/K-FRTB-ASA/milestone/6): open; 0 closed / 0 open issues.
-- [v0.5.0 — Workbook and user workflow](https://github.com/danielep71/K-FRTB-ASA/milestone/7): open; 4 closed / 6 open issues.
+- [v0.5.0 — Workbook and user workflow](https://github.com/danielep71/K-FRTB-ASA/milestone/7): open; 11 closed / 1 open issues.
 - [v0.6.0 — Independent validation](https://github.com/danielep71/K-FRTB-ASA/milestone/8): open; 0 closed / 0 open issues.
-- [v0.7.0 — Operational hardening](https://github.com/danielep71/K-FRTB-ASA/milestone/9): open; 0 closed / 1 open issues.
+- [v0.7.0 — Operational hardening](https://github.com/danielep71/K-FRTB-ASA/milestone/9): open; 1 closed / 0 open issues.
 - [v0.9.0 — Release candidate and certification dossier](https://github.com/danielep71/K-FRTB-ASA/milestone/10): open; 0 closed / 0 open issues.
 - [v0.8.0 — COREP reporting templates](https://github.com/danielep71/K-FRTB-ASA/milestone/11): open; 1 closed / 7 open issues.
 
