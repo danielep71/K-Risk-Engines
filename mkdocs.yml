@@ -45,14 +45,17 @@ nav:
       - K-FRTB-SA: engines/frtb/index.md
       - K-FRTB-SSA: engines/ssa/index.md
       - K-CVA: engines/cva/index.md
+      - At a glance: reference/market-risk-at-a-glance.md
   - IRRBB:
       - Overview: domains/irrbb.md
       - K-IRRBB NMDs: engines/nmd/index.md
       - K-IRRBB Prepayment Models: engines/prepayment/index.md
+      - At a glance: reference/irrbb-at-a-glance.md
   - Liquidity:
       - Overview: domains/liquidity.md
       - K-LCR: engines/lcr/index.md
       - K-NSFR: engines/nsfr/index.md
+      - At a glance: reference/liquidity-at-a-glance.md
   - Evidence:
       - Portfolio snapshot: portfolio-status.md
       - Compatibility specimen: compatibility.md
