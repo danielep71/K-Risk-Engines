@@ -161,7 +161,8 @@ The [documentation portal](https://danielep71.github.io/K-Risk-Engines/documenta
 is generated at deployment from the hub's portfolio sources with Zensical
 (`mkdocs.yml`, `tools/portal/`); it gathers each engine's methodology,
 validation, Excel evidence and limitations documents at audited commits, and
-the CCR reference poster. See the
+the four "at a glance" reference posters (counterparty credit risk, market risk,
+IRRBB and liquidity). See the
 [portal document](docs/DOCUMENT_PORTAL_PILOT.md).
 
 GitHub Pages publishes with GitHub Actions: the `deploy` job of
@@ -230,7 +231,7 @@ Agreement with a benchmark supports a review; it does not by itself establish mo
 
 ## 🗺️ Portfolio direction
 
-Develop each project on its own validation evidence, with an explicit modelling scope and validation plan, and maintain consistent presentation and documentation across the collection. K-SACCR and K-SFTs publish releases; K-CVA, K-LCR and K-NSFR, the newest public projects, start from repository setup. The current status of each project is in the portfolio table above; detailed milestones remain in each model repository.
+Develop each project on its own validation evidence, with an explicit modelling scope and validation plan, and maintain consistent presentation and documentation across the collection. K-SACCR, K-IRRBB NMDs, K-FRTB-SSA and K-SFTs have published releases; K-FRTB-SA, K-IRRBB Prepayment Models and K-LCR are prototypes without a published stable release; K-CVA and K-NSFR are still at repository setup. The current status of each project is in the portfolio table above; detailed milestones remain in each model repository.
 
 ---
 
