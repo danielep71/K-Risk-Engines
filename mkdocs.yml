@@ -45,6 +45,7 @@ nav:
       - K-FRTB-SA: engines/frtb/index.md
       - K-FRTB-SSA: engines/ssa/index.md
       - K-CVA: engines/cva/index.md
+      - At a glance: reference/market-risk-at-a-glance.md
   - IRRBB:
       - Overview: domains/irrbb.md
       - K-IRRBB NMDs: engines/nmd/index.md
