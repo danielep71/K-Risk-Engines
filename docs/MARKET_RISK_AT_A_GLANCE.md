@@ -34,7 +34,7 @@ play date are not reflected. The regulatory content of the poster has not been
 validated in this repository.
 
 It is a reference for the market risk domain, not a statement of what the
-portfolio implements: [K-FRTB-SA](https://github.com/danielep71/K-FRTB-ASA),
+portfolio implements: [K-FRTB-ASA](https://github.com/danielep71/K-FRTB-ASA),
 [K-FRTB-SSA](https://github.com/danielep71/K-FRTB-SSA) and
 [K-CVA](https://github.com/danielep71/K-CVA) document their own scope,
 methodology, validation evidence and limitations.
