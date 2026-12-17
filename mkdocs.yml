@@ -53,6 +53,7 @@ nav:
       - Overview: domains/liquidity.md
       - K-LCR: engines/lcr/index.md
       - K-NSFR: engines/nsfr/index.md
+      - At a glance: reference/liquidity-at-a-glance.md
   - Evidence:
       - Portfolio snapshot: portfolio-status.md
       - Compatibility specimen: compatibility.md

@@ -22,7 +22,8 @@ TOPICS = {'status': 'Status', 'release': 'Release', 'milestones': 'Milestones',
           'methodology': 'Methodology', 'validation': 'Validation',
           'excel-evidence': 'Excel evidence', 'limitations': 'Limitations'}
 # Hub reference documents, copied byte for byte from docs/ into reference/.
-REFERENCES = {'CCR': [('CCR_AT_A_GLANCE.md', 'ccr-at-a-glance.md', 'Counterparty credit risk at a glance')]}
+REFERENCES = {'CCR': [('CCR_AT_A_GLANCE.md', 'ccr-at-a-glance.md', 'Counterparty credit risk at a glance')],
+              'Liquidity': [('LIQUIDITY_AT_A_GLANCE.md', 'liquidity-at-a-glance.md', 'Liquidity risk at a glance')]}
 
 
 def write(path: str, text: str) -> None:
