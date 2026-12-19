@@ -57,9 +57,9 @@
       },
       {
         "number": 6,
-        "title": "v1.4.0 - Advanced Products and FX Provenance",
+        "title": "v1.4.0 - Engine Separation and Incremental EAD",
         "state": "open",
-        "open_issues": 3,
+        "open_issues": 8,
         "closed_issues": 0,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/6"
@@ -75,7 +75,7 @@
       },
       {
         "number": 8,
-        "title": "v1.6.0 - Original Exposure Method",
+        "title": "v1.7.0 - Original Exposure Method and Advanced Products",
         "state": "open",
         "open_issues": 2,
         "closed_issues": 0,
@@ -134,8 +134,8 @@
         "number": 15,
         "title": "v2.0.0 - Python Desktop Application",
         "state": "open",
-        "open_issues": 7,
-        "closed_issues": 2,
+        "open_issues": 6,
+        "closed_issues": 5,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/15"
       },
@@ -162,8 +162,8 @@
         "number": 18,
         "title": "v1.3.6 - Limits and Dashboard",
         "state": "open",
-        "open_issues": 10,
-        "closed_issues": 0,
+        "open_issues": 7,
+        "closed_issues": 25,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/18"
       },
@@ -175,18 +175,27 @@
         "closed_issues": 0,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/21"
+      },
+      {
+        "number": 22,
+        "title": "v1.6.0 - Exposure Analytics",
+        "state": "open",
+        "open_issues": 3,
+        "closed_issues": 0,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-SACCR/milestone/22"
       }
     ],
     "sources": [
       {
         "path": "README.md",
-        "sha256": "30b4e98589c83a8eb00addfab7618b3dcd6d534c9b98e5c506ffa8cdf1a662d1",
-        "url": "https://github.com/danielep71/K-SACCR/blob/3abd5d56e60cc52affb8e51f29372b2b68dac4f6/README.md"
+        "sha256": "dbcb4ef7c96be0450eefb7aaf26e0cb56c4673a858e118175a0673e57f749b5c",
+        "url": "https://github.com/danielep71/K-SACCR/blob/17424fb026b16d08c2e5ba5a04f261ab3ba148f5/README.md"
       },
       {
         "path": "docs/methodology/README.md",
-        "sha256": "bef928412c3a58c1da0f6e15e881dde350ec4c5e9b66b8b1577b0e6d721c4c65",
-        "url": "https://github.com/danielep71/K-SACCR/blob/3abd5d56e60cc52affb8e51f29372b2b68dac4f6/docs/methodology/README.md"
+        "sha256": "d8a8573006d2629e8ca41b7886fb1401aa49c61638bcf4f3e41f1bed0a675c85",
+        "url": "https://github.com/danielep71/K-SACCR/blob/17424fb026b16d08c2e5ba5a04f261ab3ba148f5/docs/methodology/README.md"
       }
     ]
   },
