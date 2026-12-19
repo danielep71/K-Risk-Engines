@@ -57,9 +57,9 @@
       },
       {
         "number": 6,
-        "title": "v1.4.0 - Advanced Products and FX Provenance",
+        "title": "v1.4.0 - Engine Separation and Incremental EAD",
         "state": "open",
-        "open_issues": 3,
+        "open_issues": 8,
         "closed_issues": 0,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/6"
@@ -75,7 +75,7 @@
       },
       {
         "number": 8,
-        "title": "v1.6.0 - Original Exposure Method",
+        "title": "v1.7.0 - Original Exposure Method and Advanced Products",
         "state": "open",
         "open_issues": 2,
         "closed_issues": 0,
@@ -134,8 +134,8 @@
         "number": 15,
         "title": "v2.0.0 - Python Desktop Application",
         "state": "open",
-        "open_issues": 7,
-        "closed_issues": 2,
+        "open_issues": 6,
+        "closed_issues": 5,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/15"
       },
@@ -162,8 +162,8 @@
         "number": 18,
         "title": "v1.3.6 - Limits and Dashboard",
         "state": "open",
-        "open_issues": 10,
-        "closed_issues": 0,
+        "open_issues": 7,
+        "closed_issues": 25,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/18"
       },
@@ -175,18 +175,27 @@
         "closed_issues": 0,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/21"
+      },
+      {
+        "number": 22,
+        "title": "v1.6.0 - Exposure Analytics",
+        "state": "open",
+        "open_issues": 3,
+        "closed_issues": 0,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-SACCR/milestone/22"
       }
     ],
     "sources": [
       {
         "path": "README.md",
-        "sha256": "30b4e98589c83a8eb00addfab7618b3dcd6d534c9b98e5c506ffa8cdf1a662d1",
-        "url": "https://github.com/danielep71/K-SACCR/blob/3abd5d56e60cc52affb8e51f29372b2b68dac4f6/README.md"
+        "sha256": "dbcb4ef7c96be0450eefb7aaf26e0cb56c4673a858e118175a0673e57f749b5c",
+        "url": "https://github.com/danielep71/K-SACCR/blob/17424fb026b16d08c2e5ba5a04f261ab3ba148f5/README.md"
       },
       {
         "path": "docs/methodology/README.md",
-        "sha256": "bef928412c3a58c1da0f6e15e881dde350ec4c5e9b66b8b1577b0e6d721c4c65",
-        "url": "https://github.com/danielep71/K-SACCR/blob/3abd5d56e60cc52affb8e51f29372b2b68dac4f6/docs/methodology/README.md"
+        "sha256": "d8a8573006d2629e8ca41b7886fb1401aa49c61638bcf4f3e41f1bed0a675c85",
+        "url": "https://github.com/danielep71/K-SACCR/blob/17424fb026b16d08c2e5ba5a04f261ab3ba148f5/docs/methodology/README.md"
       }
     ]
   },
@@ -308,12 +317,12 @@
   {
     "id": "frtb",
     "repo": "danielep71/K-FRTB-ASA",
-    "status": "Version 0.4.0 is a prototype, tagged v0.4.0. It closes the v0.4.0 — Calculation engine completion milestone with its exit condition reached (closeout, #586). It implements the standardized approach for market risk of the EU CRR3 in Excel VBA, with parameters checked against the CRR text (differences from Basel), and every output is reconciled with an independent Python reference. The first tagged version, v0.3.0, follows Basel MAR21-MAR23 (closeout, #448). v1.0 will certify the Excel/VBA workbook on the EU CRR3 profile, with securitizations included since #537 (#538, #539, #540) and the COREP reporting templates (#548) (scope). Desktop Excel runs are recorded on one host, from the first run on 323260b (evidence) to the unattended check tools\\Check-FRTB-Excel.cmd (#274). The last recorded check is on b5186f0 of main, 37 of 37, with the securitizations and the CSV staging sheets (#564) (evidence); the v0.4.0 closeout lists the checks of the milestone, and the tag records the full check of its own commit. No result is validated for regulatory use (validation).",
+    "status": "Version 0.4.0 is a prototype, tagged v0.4.0. It closes the v0.4.0 — Calculation engine completion milestone with its exit condition reached (closeout, #586). It implements the standardized approach for market risk of the EU CRR3 in Excel VBA, with parameters checked against the CRR text (differences from Basel), and every output is reconciled with an independent Python reference. The first tagged version, v0.3.0, follows Basel MAR21-MAR23 (closeout, #448). v1.0 will certify the Excel/VBA workbook on the EU CRR3 profile, with securitizations included since #537 (#538, #539, #540) and the COREP reporting templates (#548) (scope). Desktop Excel runs are recorded on one host, from the first run on 323260b (evidence) to the unattended check tools\\Check-FRTB-Excel.cmd (#274). The last recorded check is on b5186f0 of main, 37 of 37, with the securitizations and the CSV staging sheets (#564) (evidence); the v0.4.0 closeout lists the checks of the milestone, and the tag records the full check of its own commit. The v0.4.0 release carries the production workbook built on the tagged commit and its user manual. No result is validated for regulatory use (validation).",
     "release": {
       "tag": "v0.4.0",
       "url": "https://github.com/danielep71/K-FRTB-ASA/releases/tag/v0.4.0",
       "published_at": "2026-12-17T20:13:33Z",
-      "notes_sha256": "f26751d99254bd83096258b10a8862ca67a9ca0e01992cc15030fc226e5c4009"
+      "notes_sha256": "bacc7aeae4635ea3be4ba2b72b050b2ec1c46857889e811dc6bb82d60cde7782"
     },
     "milestones": [
       {
@@ -365,8 +374,8 @@
         "number": 7,
         "title": "v0.5.0 — Workbook and user workflow",
         "state": "open",
-        "open_issues": 1,
-        "closed_issues": 11,
+        "open_issues": 5,
+        "closed_issues": 15,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-FRTB-ASA/milestone/7"
       },
@@ -410,13 +419,13 @@
     "sources": [
       {
         "path": "README.md",
-        "sha256": "4db1af856d3dec4f46268e6d29f732ae0b7a3dcce13705ca967f6b2c57704b1d",
-        "url": "https://github.com/danielep71/K-FRTB-ASA/blob/1a081bfb27f5a614e5687504af9f8dbe85707439/README.md"
+        "sha256": "7466e4d6c84795473acfb633c96db68fdb08f7d533071739112304494fe5ab0c",
+        "url": "https://github.com/danielep71/K-FRTB-ASA/blob/3b09eb359392092d6d964501ccefe2ab73e21786/README.md"
       },
       {
         "path": "docs/validation.md",
         "sha256": "eaa413881c0a780ce48143f4290b5fbab0c03a636bae7a9af9a4cc1da77a9968",
-        "url": "https://github.com/danielep71/K-FRTB-ASA/blob/1a081bfb27f5a614e5687504af9f8dbe85707439/docs/validation.md"
+        "url": "https://github.com/danielep71/K-FRTB-ASA/blob/3b09eb359392092d6d964501ccefe2ab73e21786/docs/validation.md"
       }
     ]
   },

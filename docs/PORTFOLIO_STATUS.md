@@ -11,8 +11,8 @@ Version 1.3.5 is the current release: the 1.3.5 GitHub Release carries the workb
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-SACCR/blob/3abd5d56e60cc52affb8e51f29372b2b68dac4f6/README.md) — content SHA-256 `30b4e98589c83a8eb00addfab7618b3dcd6d534c9b98e5c506ffa8cdf1a662d1`
-- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/3abd5d56e60cc52affb8e51f29372b2b68dac4f6/docs/methodology/README.md) — content SHA-256 `bef928412c3a58c1da0f6e15e881dde350ec4c5e9b66b8b1577b0e6d721c4c65`
+- [README.md](https://github.com/danielep71/K-SACCR/blob/17424fb026b16d08c2e5ba5a04f261ab3ba148f5/README.md) — content SHA-256 `dbcb4ef7c96be0450eefb7aaf26e0cb56c4673a858e118175a0673e57f749b5c`
+- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/17424fb026b16d08c2e5ba5a04f261ab3ba148f5/docs/methodology/README.md) — content SHA-256 `d8a8573006d2629e8ca41b7886fb1401aa49c61638bcf4f3e41f1bed0a675c85`
 - Published release: [v1.3.5](https://github.com/danielep71/K-SACCR/releases/tag/v1.3.5) (2026-12-08T18:11:20Z)
 
 ### 🏁 Milestones (tracking only)
@@ -22,19 +22,20 @@ Version 1.3.5 is the current release: the 1.3.5 GitHub Release carries the workb
 - [v1.1.0 - CSV Import, Staging and Workbook Protection](https://github.com/danielep71/K-SACCR/milestone/3): closed; 32 closed / 0 open issues.
 - [v1.2.0 - Excel Ribbon Interface](https://github.com/danielep71/K-SACCR/milestone/4): closed; 14 closed / 0 open issues.
 - [v1.3.0 - Diagnostics and Independent Validation](https://github.com/danielep71/K-SACCR/milestone/5): closed; 59 closed / 0 open issues.
-- [v1.4.0 - Advanced Products and FX Provenance](https://github.com/danielep71/K-SACCR/milestone/6): open; 0 closed / 3 open issues.
+- [v1.4.0 - Engine Separation and Incremental EAD](https://github.com/danielep71/K-SACCR/milestone/6): open; 0 closed / 8 open issues.
 - [v1.5.0 - Simplified SA-CCR](https://github.com/danielep71/K-SACCR/milestone/7): open; 0 closed / 3 open issues.
-- [v1.6.0 - Original Exposure Method](https://github.com/danielep71/K-SACCR/milestone/8): open; 0 closed / 2 open issues.
+- [v1.7.0 - Original Exposure Method and Advanced Products](https://github.com/danielep71/K-SACCR/milestone/8): open; 0 closed / 2 open issues.
 - v1.8.0 - Securities Financing Transactions: historical snapshot recorded open; 0 closed / 1 open issues. Milestone URL no longer available as of 2026-10-27.
 - v1.9.0 - Regulatory CVA Risk: historical snapshot recorded open; 0 closed / 1 open issues. Milestone URL no longer available as of 2026-10-27.
 - v1.10.0 - Risk-Weighted Assets and Capital: historical snapshot recorded open; 0 closed / 2 open issues. Milestone URL no longer available as of 2026-10-27.
 - [v1.0.1 - Post release hardening](https://github.com/danielep71/K-SACCR/milestone/13): closed; 9 closed / 0 open issues.
 - [v1.0.2 - Clearing Coverage and CCP Completeness](https://github.com/danielep71/K-SACCR/milestone/14): closed; 10 closed / 0 open issues.
-- [v2.0.0 - Python Desktop Application](https://github.com/danielep71/K-SACCR/milestone/15): open; 2 closed / 7 open issues.
+- [v2.0.0 - Python Desktop Application](https://github.com/danielep71/K-SACCR/milestone/15): open; 5 closed / 6 open issues.
 - [v1.3.5 - COREP Templates](https://github.com/danielep71/K-SACCR/milestone/16): closed; 24 closed / 0 open issues.
 - v1.3.1 - Dashboard and reporting: historical snapshot recorded open; 0 closed / 0 open issues. Milestone URL no longer available as of 2026-11-11.
-- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): open; 0 closed / 10 open issues.
+- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): open; 25 closed / 7 open issues.
 - [v2.1.0 - Standalone Python Engine](https://github.com/danielep71/K-SACCR/milestone/21): open; 0 closed / 11 open issues.
+- [v1.6.0 - Exposure Analytics](https://github.com/danielep71/K-SACCR/milestone/22): open; 0 closed / 3 open issues.
 
 <a id="nmd"></a>
 ## 🧩 K-IRRBB NMDs
@@ -63,12 +64,12 @@ v0.3.0 - Decay model (in progress). v0.2.0, released on 2026-12-10 (tag v0.2.0),
 <a id="frtb"></a>
 ## 🧩 K-FRTB-ASA
 
-Version 0.4.0 is a prototype, tagged v0.4.0. It closes the v0.4.0 — Calculation engine completion milestone with its exit condition reached (closeout, #586). It implements the standardized approach for market risk of the EU CRR3 in Excel VBA, with parameters checked against the CRR text (differences from Basel), and every output is reconciled with an independent Python reference. The first tagged version, v0.3.0, follows Basel MAR21-MAR23 (closeout, #448). v1.0 will certify the Excel/VBA workbook on the EU CRR3 profile, with securitizations included since #537 (#538, #539, #540) and the COREP reporting templates (#548) (scope). Desktop Excel runs are recorded on one host, from the first run on 323260b (evidence) to the unattended check tools\Check-FRTB-Excel.cmd (#274). The last recorded check is on b5186f0 of main, 37 of 37, with the securitizations and the CSV staging sheets (#564) (evidence); the v0.4.0 closeout lists the checks of the milestone, and the tag records the full check of its own commit. No result is validated for regulatory use (validation).
+Version 0.4.0 is a prototype, tagged v0.4.0. It closes the v0.4.0 — Calculation engine completion milestone with its exit condition reached (closeout, #586). It implements the standardized approach for market risk of the EU CRR3 in Excel VBA, with parameters checked against the CRR text (differences from Basel), and every output is reconciled with an independent Python reference. The first tagged version, v0.3.0, follows Basel MAR21-MAR23 (closeout, #448). v1.0 will certify the Excel/VBA workbook on the EU CRR3 profile, with securitizations included since #537 (#538, #539, #540) and the COREP reporting templates (#548) (scope). Desktop Excel runs are recorded on one host, from the first run on 323260b (evidence) to the unattended check tools\Check-FRTB-Excel.cmd (#274). The last recorded check is on b5186f0 of main, 37 of 37, with the securitizations and the CSV staging sheets (#564) (evidence); the v0.4.0 closeout lists the checks of the milestone, and the tag records the full check of its own commit. The v0.4.0 release carries the production workbook built on the tagged commit and its user manual. No result is validated for regulatory use (validation).
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-FRTB-ASA/blob/1a081bfb27f5a614e5687504af9f8dbe85707439/README.md) — content SHA-256 `4db1af856d3dec4f46268e6d29f732ae0b7a3dcce13705ca967f6b2c57704b1d`
-- [docs/validation.md](https://github.com/danielep71/K-FRTB-ASA/blob/1a081bfb27f5a614e5687504af9f8dbe85707439/docs/validation.md) — content SHA-256 `eaa413881c0a780ce48143f4290b5fbab0c03a636bae7a9af9a4cc1da77a9968`
+- [README.md](https://github.com/danielep71/K-FRTB-ASA/blob/3b09eb359392092d6d964501ccefe2ab73e21786/README.md) — content SHA-256 `7466e4d6c84795473acfb633c96db68fdb08f7d533071739112304494fe5ab0c`
+- [docs/validation.md](https://github.com/danielep71/K-FRTB-ASA/blob/3b09eb359392092d6d964501ccefe2ab73e21786/docs/validation.md) — content SHA-256 `eaa413881c0a780ce48143f4290b5fbab0c03a636bae7a9af9a4cc1da77a9968`
 - Published release: [v0.4.0](https://github.com/danielep71/K-FRTB-ASA/releases/tag/v0.4.0) (2026-12-17T20:13:33Z)
 
 ### 🏁 Milestones (tracking only)
@@ -78,7 +79,7 @@ Version 0.4.0 is a prototype, tagged v0.4.0. It closes the v0.4.0 — Calculatio
 - [v0.3.0 — Regulatory baseline and certification scope](https://github.com/danielep71/K-FRTB-ASA/milestone/3): closed; 30 closed / 0 open issues.
 - [v0.4.0 — Calculation engine completion](https://github.com/danielep71/K-FRTB-ASA/milestone/5): closed; 35 closed / 0 open issues.
 - [v1.0.0 — First certified release](https://github.com/danielep71/K-FRTB-ASA/milestone/6): open; 0 closed / 0 open issues.
-- [v0.5.0 — Workbook and user workflow](https://github.com/danielep71/K-FRTB-ASA/milestone/7): open; 11 closed / 1 open issues.
+- [v0.5.0 — Workbook and user workflow](https://github.com/danielep71/K-FRTB-ASA/milestone/7): open; 15 closed / 5 open issues.
 - [v0.6.0 — Independent validation](https://github.com/danielep71/K-FRTB-ASA/milestone/8): open; 0 closed / 0 open issues.
 - [v0.7.0 — Operational hardening](https://github.com/danielep71/K-FRTB-ASA/milestone/9): open; 1 closed / 0 open issues.
 - [v0.9.0 — Release candidate and certification dossier](https://github.com/danielep71/K-FRTB-ASA/milestone/10): open; 0 closed / 0 open issues.
