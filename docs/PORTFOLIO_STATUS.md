@@ -68,22 +68,22 @@ Version 0.4.0 is a prototype, tagged v0.4.0. It closes the v0.4.0 — Calculatio
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-FRTB-ASA/blob/3b09eb359392092d6d964501ccefe2ab73e21786/README.md) — content SHA-256 `7466e4d6c84795473acfb633c96db68fdb08f7d533071739112304494fe5ab0c`
-- [docs/validation.md](https://github.com/danielep71/K-FRTB-ASA/blob/3b09eb359392092d6d964501ccefe2ab73e21786/docs/validation.md) — content SHA-256 `eaa413881c0a780ce48143f4290b5fbab0c03a636bae7a9af9a4cc1da77a9968`
+- [README.md](https://github.com/danielep71/K-FRTB-ASA/blob/e264fd5d0da09c96b99703a8dc30e18ffeba3a1f/README.md) — content SHA-256 `461e74b0b312884afff40885702b406b99a7282d0d570f2e1def8f90f2c9bc18`
+- [docs/validation.md](https://github.com/danielep71/K-FRTB-ASA/blob/e264fd5d0da09c96b99703a8dc30e18ffeba3a1f/docs/validation.md) — content SHA-256 `eaa413881c0a780ce48143f4290b5fbab0c03a636bae7a9af9a4cc1da77a9968`
 - Published release: [v0.4.0](https://github.com/danielep71/K-FRTB-ASA/releases/tag/v0.4.0) (2026-12-17T20:13:33Z)
 
 ### 🏁 Milestones (tracking only)
 
-- [v0.1.0 — Repo setup](https://github.com/danielep71/K-FRTB-ASA/milestone/1): closed; 10 closed / 0 open issues.
-- [v0.2.0 — ASA prototype](https://github.com/danielep71/K-FRTB-ASA/milestone/2): closed; 96 closed / 0 open issues.
-- [v0.3.0 — Regulatory baseline and certification scope](https://github.com/danielep71/K-FRTB-ASA/milestone/3): closed; 30 closed / 0 open issues.
-- [v0.4.0 — Calculation engine completion](https://github.com/danielep71/K-FRTB-ASA/milestone/5): closed; 35 closed / 0 open issues.
-- [v1.0.0 — First certified release](https://github.com/danielep71/K-FRTB-ASA/milestone/6): open; 0 closed / 0 open issues.
-- [v0.5.0 — Workbook and user workflow](https://github.com/danielep71/K-FRTB-ASA/milestone/7): open; 15 closed / 5 open issues.
-- [v0.6.0 — Independent validation](https://github.com/danielep71/K-FRTB-ASA/milestone/8): open; 0 closed / 0 open issues.
-- [v0.7.0 — Operational hardening](https://github.com/danielep71/K-FRTB-ASA/milestone/9): open; 1 closed / 0 open issues.
-- [v0.9.0 — Release candidate and certification dossier](https://github.com/danielep71/K-FRTB-ASA/milestone/10): open; 0 closed / 0 open issues.
-- [v0.8.0 — COREP reporting templates](https://github.com/danielep71/K-FRTB-ASA/milestone/11): open; 1 closed / 7 open issues.
+- [v0.1.0 - Repository foundation](https://github.com/danielep71/K-FRTB-ASA/milestone/1): closed; 10 closed / 0 open issues.
+- [v0.2.0 - ASA prototype](https://github.com/danielep71/K-FRTB-ASA/milestone/2): closed; 96 closed / 0 open issues.
+- [v0.3.0 - Regulatory baseline and certification scope](https://github.com/danielep71/K-FRTB-ASA/milestone/3): closed; 30 closed / 0 open issues.
+- [v0.4.0 - Complete calculation engine](https://github.com/danielep71/K-FRTB-ASA/milestone/5): closed; 35 closed / 0 open issues.
+- [v1.0.0 - First certified release](https://github.com/danielep71/K-FRTB-ASA/milestone/6): open; 0 closed / 0 open issues.
+- [v0.5.0 - Guided workbook workflow](https://github.com/danielep71/K-FRTB-ASA/milestone/7): open; 20 closed / 2 open issues.
+- [v0.6.0 - Independent validation](https://github.com/danielep71/K-FRTB-ASA/milestone/8): open; 0 closed / 0 open issues.
+- [v0.7.0 - Operational hardening](https://github.com/danielep71/K-FRTB-ASA/milestone/9): open; 1 closed / 0 open issues.
+- [v0.9.0 - Release candidate and certification dossier](https://github.com/danielep71/K-FRTB-ASA/milestone/10): open; 0 closed / 0 open issues.
+- [v0.8.0 - COREP reporting templates](https://github.com/danielep71/K-FRTB-ASA/milestone/11): open; 1 closed / 7 open issues.
 
 <a id="ssa"></a>
 ## 🧩 K-FRTB-SSA
