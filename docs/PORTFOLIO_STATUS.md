@@ -142,18 +142,19 @@ Status: working prototype, not a validated method. The repository holds a protot
 <a id="cva"></a>
 ## 🧩 K-CVA
 
-Repository setup only. There is no calculation engine, public API, workbook or validated method yet. Nothing here should be used to compute capital. Repository CI checks infrastructure; it does not establish numerical correctness or regulatory compliance.
+Unvalidated prototype. The repository holds a BA-CVA prototype, ported as delivered, and the tooling that builds and synchronises its workbook. No calculation, parameter or method is numerically or regulatorily validated, and no workbook is released. Nothing here should be used to compute capital. Repository CI checks infrastructure; it does not establish numerical correctness or regulatory compliance.
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-CVA/blob/92d0e983357fe7a5696050ed7fec4dbe4ff91072/README.md) — content SHA-256 `d9c227b8c7ef1f04cf5cf62ab0a7e2c8095ca46a48529ba60664d4d11876dd21`
-- [docs/methodology/README.md](https://github.com/danielep71/K-CVA/blob/92d0e983357fe7a5696050ed7fec4dbe4ff91072/docs/methodology/README.md) — content SHA-256 `edb95552337b7ac614297b25ac4cf2a3597fb6e30dce700adf8afb7a69830cb7`
+- [README.md](https://github.com/danielep71/K-CVA/blob/1f2112511881e4cb063a7c2724ba5998db8296c0/README.md) — content SHA-256 `720639062156d940e4e9b6311f3747a41a21842a61586e68a6fe81b2a3f97638`
+- [docs/methodology/README.md](https://github.com/danielep71/K-CVA/blob/1f2112511881e4cb063a7c2724ba5998db8296c0/docs/methodology/README.md) — content SHA-256 `e30d17b94fb1f1ee52bc601b726eb8acc78a682e17a34d527126749735f7fba9`
 - No published stable release (drafts and prereleases excluded).
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 - Repo setup](https://github.com/danielep71/K-CVA/milestone/1): closed; 43 closed / 0 open issues.
-- [v0.2.0 - Prototype setup](https://github.com/danielep71/K-CVA/milestone/2): open; 0 closed / 6 open issues.
+- [v0.2.0 - Prototype setup](https://github.com/danielep71/K-CVA/milestone/2): closed; 14 closed / 0 open issues.
+- [v0.3.0 - Workbook alignment](https://github.com/danielep71/K-CVA/milestone/3): open; 1 closed / 16 open issues.
 
 <a id="lcr"></a>
 ## 🧩 K-LCR
@@ -174,15 +175,15 @@ Prototype. A prototype workbook of the EU profile is in the repository: it calcu
 <a id="nsfr"></a>
 ## 🧩 K-NSFR
 
-Repository setup (v0.1.0). No admitted NSFR calculation engine, workbook or validated regulatory profile exists yet; the benchmark prototype is stored but not admitted. Do not use this baseline for regulatory reporting, production decisions or a claim of compliance.
+Prototype setup (v0.2.0). No admitted NSFR calculation engine or validated regulatory profile exists yet: the workbook template is a macro-free layout without factors or data, and the benchmark prototype is stored but not admitted; its VBA modules are in src/ (#137), with a draft parameter set and no Excel evidence of their calculation. Do not use this baseline for regulatory reporting, production decisions or a claim of compliance.
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-NSFR/blob/3dca8965cce5ee3e03baf74fbf53d6ba0bd3fd26/README.md) — content SHA-256 `f57100299c5a21fac61eb00388d13376e5f6d0b9db667780452998ba91e83d59`
-- [docs/DECISIONS.md](https://github.com/danielep71/K-NSFR/blob/3dca8965cce5ee3e03baf74fbf53d6ba0bd3fd26/docs/DECISIONS.md) — content SHA-256 `2d95280283349169157a7440eb80e2ec5f5147018b20d98acb6e834f5ab02c38`
+- [README.md](https://github.com/danielep71/K-NSFR/blob/4a10a4ba132b2cf8b1ae8a57e0b97d7618c8f4e1/README.md) — content SHA-256 `72f06b7bf0eb950461529bbc90397cc2294d5a1387e233a3e8f81fd88f1b3a48`
+- [docs/DECISIONS.md](https://github.com/danielep71/K-NSFR/blob/4a10a4ba132b2cf8b1ae8a57e0b97d7618c8f4e1/docs/DECISIONS.md) — content SHA-256 `07738f697af5b70295bbe84308778e5465005b266d721ef1b732549a891a3e62`
 - No published stable release (drafts and prereleases excluded).
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 - Repo setup](https://github.com/danielep71/K-NSFR/milestone/1): closed; 63 closed / 0 open issues.
-- [v0.2.0 - Prototype Setup](https://github.com/danielep71/K-NSFR/milestone/2): open; 4 closed / 8 open issues.
+- [v0.2.0 - Prototype setup](https://github.com/danielep71/K-NSFR/milestone/2): open; 32 closed / 0 open issues.
