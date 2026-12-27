@@ -658,8 +658,13 @@
   {
     "id": "lcr",
     "repo": "danielep71/K-LCR",
-    "status": "Prototype. A prototype workbook of the EU profile is in the repository: it calculates an LCR, and nothing validates it. There is no validated workbook, Excel import/compile run or supported host claim yet. Windows desktop Excel 64-bit is an engineering target, not a tested configuration. This project is intended for reference and independent validation, not operational reporting or production use.",
-    "release": null,
+    "status": "Prototype. A prototype workbook of the EU profile is in the repository: it calculates an LCR, and nothing validates it. There is no validated workbook. On 2026-12-11 the VBA was imported, compiled and its test harness run on one Windows desktop Excel 64-bit build (#15); no other host is tested. This project is intended for reference and independent validation, not operational reporting or production use.",
+    "release": {
+      "tag": "v0.2.0",
+      "url": "https://github.com/danielep71/K-LCR/releases/tag/v0.2.0",
+      "published_at": "2026-12-27T21:34:23Z",
+      "notes_sha256": "74d07afc1ddd07d7bc4dff428bf2663e3e90216ec8b964bdbdd155fbb2936fb4"
+    },
     "milestones": [
       {
         "number": 1,
@@ -673,23 +678,95 @@
       {
         "number": 2,
         "title": "v0.2.0 - Prototype setup",
-        "state": "open",
-        "open_issues": 6,
-        "closed_issues": 26,
-        "closed_at": null,
+        "state": "closed",
+        "open_issues": 0,
+        "closed_issues": 36,
+        "closed_at": "2026-12-27T21:36:10Z",
         "html_url": "https://github.com/danielep71/K-LCR/milestone/2"
+      },
+      {
+        "number": 3,
+        "title": "v0.3.0 - Architecture and regulatory alignment",
+        "state": "open",
+        "open_issues": 15,
+        "closed_issues": 0,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-LCR/milestone/3"
+      },
+      {
+        "number": 4,
+        "title": "v0.4.0 - EU LCR calculation engine",
+        "state": "open",
+        "open_issues": 16,
+        "closed_issues": 0,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-LCR/milestone/4"
+      },
+      {
+        "number": 5,
+        "title": "v0.5.0 - Guided Excel workbook",
+        "state": "open",
+        "open_issues": 12,
+        "closed_issues": 0,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-LCR/milestone/5"
+      },
+      {
+        "number": 6,
+        "title": "v0.6.0 - Independent validation and benchmarks",
+        "state": "open",
+        "open_issues": 12,
+        "closed_issues": 0,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-LCR/milestone/6"
+      },
+      {
+        "number": 7,
+        "title": "v0.7.0 - Basel profile and regulatory comparison",
+        "state": "open",
+        "open_issues": 10,
+        "closed_issues": 0,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-LCR/milestone/7"
+      },
+      {
+        "number": 8,
+        "title": "v0.8.0 - Bank reconciliation and COREP",
+        "state": "open",
+        "open_issues": 14,
+        "closed_issues": 0,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-LCR/milestone/8"
+      },
+      {
+        "number": 9,
+        "title": "v0.9.0 - Analytics and release candidate",
+        "state": "open",
+        "open_issues": 12,
+        "closed_issues": 0,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-LCR/milestone/9"
+      },
+      {
+        "number": 10,
+        "title": "v1.0.0 - First release",
+        "state": "open",
+        "open_issues": 10,
+        "closed_issues": 0,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-LCR/milestone/10"
       }
     ],
     "sources": [
       {
         "path": "README.md",
-        "sha256": "97116828a029ea3515ef4f85b0e65a383adcdffbe2d5dd2d3e8133161053f5d2",
-        "url": "https://github.com/danielep71/K-LCR/blob/5cf8bf2ecfbd69a1bbdaf88f05a9860e3bababd2/README.md"
+        "sha256": "c9dd6058b26d3cae655cee6b726103f60ebe7856ad7b7159c87c8665fc5a4234",
+        "url": "https://github.com/danielep71/K-LCR/blob/743efbe98e08a47c8f247ddde6b76f3445d1fcfa/README.md"
       },
       {
         "path": "docs/DECISIONS.md",
-        "sha256": "dd4f942b6e3769d57a4c64cf62018100ae6fc7ab456eb0703fbcc253cf746b60",
-        "url": "https://github.com/danielep71/K-LCR/blob/5cf8bf2ecfbd69a1bbdaf88f05a9860e3bababd2/docs/DECISIONS.md"
+        "sha256": "e5ffc2452e1a65de66d8fccaa78abd85519865e93499c5f97c06f52d1628fc99",
+        "url": "https://github.com/danielep71/K-LCR/blob/743efbe98e08a47c8f247ddde6b76f3445d1fcfa/docs/DECISIONS.md"
       }
     ]
   },
