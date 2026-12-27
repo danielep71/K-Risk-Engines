@@ -159,18 +159,26 @@ Unvalidated prototype. The repository holds a BA-CVA prototype, ported as delive
 <a id="lcr"></a>
 ## 🧩 K-LCR
 
-Prototype. A prototype workbook of the EU profile is in the repository: it calculates an LCR, and nothing validates it. There is no validated workbook, Excel import/compile run or supported host claim yet. Windows desktop Excel 64-bit is an engineering target, not a tested configuration. This project is intended for reference and independent validation, not operational reporting or production use.
+Prototype. A prototype workbook of the EU profile is in the repository: it calculates an LCR, and nothing validates it. There is no validated workbook. On 2026-12-11 the VBA was imported, compiled and its test harness run on one Windows desktop Excel 64-bit build (#15); no other host is tested. This project is intended for reference and independent validation, not operational reporting or production use.
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-LCR/blob/5cf8bf2ecfbd69a1bbdaf88f05a9860e3bababd2/README.md) — content SHA-256 `97116828a029ea3515ef4f85b0e65a383adcdffbe2d5dd2d3e8133161053f5d2`
-- [docs/DECISIONS.md](https://github.com/danielep71/K-LCR/blob/5cf8bf2ecfbd69a1bbdaf88f05a9860e3bababd2/docs/DECISIONS.md) — content SHA-256 `dd4f942b6e3769d57a4c64cf62018100ae6fc7ab456eb0703fbcc253cf746b60`
-- No published stable release (drafts and prereleases excluded).
+- [README.md](https://github.com/danielep71/K-LCR/blob/743efbe98e08a47c8f247ddde6b76f3445d1fcfa/README.md) — content SHA-256 `c9dd6058b26d3cae655cee6b726103f60ebe7856ad7b7159c87c8665fc5a4234`
+- [docs/DECISIONS.md](https://github.com/danielep71/K-LCR/blob/743efbe98e08a47c8f247ddde6b76f3445d1fcfa/docs/DECISIONS.md) — content SHA-256 `e5ffc2452e1a65de66d8fccaa78abd85519865e93499c5f97c06f52d1628fc99`
+- Published release: [v0.2.0](https://github.com/danielep71/K-LCR/releases/tag/v0.2.0) (2026-12-27T21:34:23Z)
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 - Repo setup](https://github.com/danielep71/K-LCR/milestone/1): closed; 59 closed / 0 open issues.
-- [v0.2.0 - Prototype setup](https://github.com/danielep71/K-LCR/milestone/2): open; 26 closed / 6 open issues.
+- [v0.2.0 - Prototype setup](https://github.com/danielep71/K-LCR/milestone/2): closed; 36 closed / 0 open issues.
+- [v0.3.0 - Architecture and regulatory alignment](https://github.com/danielep71/K-LCR/milestone/3): open; 0 closed / 15 open issues.
+- [v0.4.0 - EU LCR calculation engine](https://github.com/danielep71/K-LCR/milestone/4): open; 0 closed / 16 open issues.
+- [v0.5.0 - Guided Excel workbook](https://github.com/danielep71/K-LCR/milestone/5): open; 0 closed / 12 open issues.
+- [v0.6.0 - Independent validation and benchmarks](https://github.com/danielep71/K-LCR/milestone/6): open; 0 closed / 12 open issues.
+- [v0.7.0 - Basel profile and regulatory comparison](https://github.com/danielep71/K-LCR/milestone/7): open; 0 closed / 10 open issues.
+- [v0.8.0 - Bank reconciliation and COREP](https://github.com/danielep71/K-LCR/milestone/8): open; 0 closed / 14 open issues.
+- [v0.9.0 - Analytics and release candidate](https://github.com/danielep71/K-LCR/milestone/9): open; 0 closed / 12 open issues.
+- [v1.0.0 - First release](https://github.com/danielep71/K-LCR/milestone/10): open; 0 closed / 10 open issues.
 
 <a id="nsfr"></a>
 ## 🧩 K-NSFR
