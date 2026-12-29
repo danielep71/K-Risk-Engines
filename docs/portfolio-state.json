@@ -688,7 +688,7 @@
         "number": 3,
         "title": "v0.3.0 - Architecture and regulatory alignment",
         "state": "open",
-        "open_issues": 15,
+        "open_issues": 16,
         "closed_issues": 1,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-LCR/milestone/3"
@@ -760,13 +760,13 @@
     "sources": [
       {
         "path": "README.md",
-        "sha256": "a77bd021f73c97bed7c5b8142c491c3e7cdf7046b445602aa8d4b7a1d5747d09",
-        "url": "https://github.com/danielep71/K-LCR/blob/0db9a5a1374ac19f80917b4e8575380f891b2482/README.md"
+        "sha256": "f0c9e86abc7dd84d825fa8561c8edbacdf8f5826b1f12eaf495131e872b62998",
+        "url": "https://github.com/danielep71/K-LCR/blob/96f52e23fd7fbb71ddf4d56ee2afd4e1cc6a469c/README.md"
       },
       {
         "path": "docs/DECISIONS.md",
-        "sha256": "281b4e42a66feab32eca58d7fbc3ac30bdaa06eb80d94fdf3dbdc67ecfa3ed15",
-        "url": "https://github.com/danielep71/K-LCR/blob/0db9a5a1374ac19f80917b4e8575380f891b2482/docs/DECISIONS.md"
+        "sha256": "8a85eb9aade94388be96d5f0d9829319e47d436aa8c8f1fd3ce15e05518d00a7",
+        "url": "https://github.com/danielep71/K-LCR/blob/96f52e23fd7fbb71ddf4d56ee2afd4e1cc6a469c/docs/DECISIONS.md"
       }
     ]
   },

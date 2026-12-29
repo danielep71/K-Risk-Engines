@@ -163,15 +163,15 @@ Prototype. A prototype workbook of the EU profile is in the repository: it calcu
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-LCR/blob/0db9a5a1374ac19f80917b4e8575380f891b2482/README.md) — content SHA-256 `a77bd021f73c97bed7c5b8142c491c3e7cdf7046b445602aa8d4b7a1d5747d09`
-- [docs/DECISIONS.md](https://github.com/danielep71/K-LCR/blob/0db9a5a1374ac19f80917b4e8575380f891b2482/docs/DECISIONS.md) — content SHA-256 `281b4e42a66feab32eca58d7fbc3ac30bdaa06eb80d94fdf3dbdc67ecfa3ed15`
+- [README.md](https://github.com/danielep71/K-LCR/blob/96f52e23fd7fbb71ddf4d56ee2afd4e1cc6a469c/README.md) — content SHA-256 `f0c9e86abc7dd84d825fa8561c8edbacdf8f5826b1f12eaf495131e872b62998`
+- [docs/DECISIONS.md](https://github.com/danielep71/K-LCR/blob/96f52e23fd7fbb71ddf4d56ee2afd4e1cc6a469c/docs/DECISIONS.md) — content SHA-256 `8a85eb9aade94388be96d5f0d9829319e47d436aa8c8f1fd3ce15e05518d00a7`
 - Published release: [v0.2.0](https://github.com/danielep71/K-LCR/releases/tag/v0.2.0) (2026-12-27T21:34:23Z)
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 - Repo setup](https://github.com/danielep71/K-LCR/milestone/1): closed; 59 closed / 0 open issues.
 - [v0.2.0 - Prototype setup](https://github.com/danielep71/K-LCR/milestone/2): closed; 36 closed / 0 open issues.
-- [v0.3.0 - Architecture and regulatory alignment](https://github.com/danielep71/K-LCR/milestone/3): open; 1 closed / 15 open issues.
+- [v0.3.0 - Architecture and regulatory alignment](https://github.com/danielep71/K-LCR/milestone/3): open; 1 closed / 16 open issues.
 - [v0.4.0 - EU LCR calculation engine](https://github.com/danielep71/K-LCR/milestone/4): open; 0 closed / 16 open issues.
 - [v0.5.0 - Guided Excel workbook](https://github.com/danielep71/K-LCR/milestone/5): open; 0 closed / 12 open issues.
 - [v0.6.0 - Independent validation and benchmarks](https://github.com/danielep71/K-LCR/milestone/6): open; 0 closed / 12 open issues.
