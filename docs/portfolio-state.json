@@ -2,7 +2,7 @@
   {
     "id": "saccr",
     "repo": "danielep71/K-SACCR",
-    "status": "Version 1.3.5 is the current release: the 1.3.5 GitHub Release carries the workbook and the user manual. The engine implements EU CRR and Basel CRE52. Basel rules are validated by the published CRE99 examples. The CRR rules that two sources exercise are validated: a bank's production SA-CCR engine on a real portfolio (#667) and an independent implementation, the R package SACCR (#100). The other CRR rules are tested against illustrative values, not validated: see Validation and the methodology.",
+    "status": "Version 1.3.6 is the current release: the 1.3.6 GitHub Release carries the workbook and the user manual. The engine implements EU CRR and Basel CRE52. Basel rules are validated by the published CRE99 examples. The CRR rules that two sources exercise are validated: a bank's production SA-CCR engine on a real portfolio (#667) and an independent implementation, the R package SACCR (#100). The other CRR rules are tested against illustrative values, not validated: see Validation and the methodology. 1.3.6 is the last public release. Development continues privately after it: later versions are not published in this repository, which stays public with its releases, source and history.",
     "release": {
       "tag": "v1.3.5",
       "url": "https://github.com/danielep71/K-SACCR/releases/tag/v1.3.5",
@@ -134,8 +134,8 @@
         "number": 15,
         "title": "v2.0.0 - Python Desktop Application",
         "state": "open",
-        "open_issues": 6,
-        "closed_issues": 5,
+        "open_issues": 4,
+        "closed_issues": 7,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/15"
       },
@@ -162,8 +162,8 @@
         "number": 18,
         "title": "v1.3.6 - Limits and Dashboard",
         "state": "open",
-        "open_issues": 7,
-        "closed_issues": 25,
+        "open_issues": 1,
+        "closed_issues": 34,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/18"
       },
@@ -180,7 +180,7 @@
         "number": 22,
         "title": "v1.6.0 - Exposure Analytics",
         "state": "open",
-        "open_issues": 3,
+        "open_issues": 7,
         "closed_issues": 0,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/22"
@@ -189,13 +189,13 @@
     "sources": [
       {
         "path": "README.md",
-        "sha256": "dbcb4ef7c96be0450eefb7aaf26e0cb56c4673a858e118175a0673e57f749b5c",
-        "url": "https://github.com/danielep71/K-SACCR/blob/17424fb026b16d08c2e5ba5a04f261ab3ba148f5/README.md"
+        "sha256": "cb00807123c6bdd8a63a5e92834565aa939ed11c2293498cd8053662533c3c8b",
+        "url": "https://github.com/danielep71/K-SACCR/blob/4df5c68f4476c15d8e534746ce94f642e977f653/README.md"
       },
       {
         "path": "docs/methodology/README.md",
-        "sha256": "d8a8573006d2629e8ca41b7886fb1401aa49c61638bcf4f3e41f1bed0a675c85",
-        "url": "https://github.com/danielep71/K-SACCR/blob/17424fb026b16d08c2e5ba5a04f261ab3ba148f5/docs/methodology/README.md"
+        "sha256": "14a167f135f5a624c76f6f1ff770ba2c7729adb28afc351bb995ec301b9f3c10",
+        "url": "https://github.com/danielep71/K-SACCR/blob/4df5c68f4476c15d8e534746ce94f642e977f653/docs/methodology/README.md"
       }
     ]
   },

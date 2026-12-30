@@ -7,12 +7,12 @@ Proposed automatically from public project sources; reviewed on merge. Release a
 <a id="saccr"></a>
 ## 🧩 K-SACCR
 
-Version 1.3.5 is the current release: the 1.3.5 GitHub Release carries the workbook and the user manual. The engine implements EU CRR and Basel CRE52. Basel rules are validated by the published CRE99 examples. The CRR rules that two sources exercise are validated: a bank&#x27;s production SA-CCR engine on a real portfolio (#667) and an independent implementation, the R package SACCR (#100). The other CRR rules are tested against illustrative values, not validated: see Validation and the methodology.
+Version 1.3.6 is the current release: the 1.3.6 GitHub Release carries the workbook and the user manual. The engine implements EU CRR and Basel CRE52. Basel rules are validated by the published CRE99 examples. The CRR rules that two sources exercise are validated: a bank&#x27;s production SA-CCR engine on a real portfolio (#667) and an independent implementation, the R package SACCR (#100). The other CRR rules are tested against illustrative values, not validated: see Validation and the methodology. 1.3.6 is the last public release. Development continues privately after it: later versions are not published in this repository, which stays public with its releases, source and history.
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-SACCR/blob/17424fb026b16d08c2e5ba5a04f261ab3ba148f5/README.md) — content SHA-256 `dbcb4ef7c96be0450eefb7aaf26e0cb56c4673a858e118175a0673e57f749b5c`
-- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/17424fb026b16d08c2e5ba5a04f261ab3ba148f5/docs/methodology/README.md) — content SHA-256 `d8a8573006d2629e8ca41b7886fb1401aa49c61638bcf4f3e41f1bed0a675c85`
+- [README.md](https://github.com/danielep71/K-SACCR/blob/4df5c68f4476c15d8e534746ce94f642e977f653/README.md) — content SHA-256 `cb00807123c6bdd8a63a5e92834565aa939ed11c2293498cd8053662533c3c8b`
+- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/4df5c68f4476c15d8e534746ce94f642e977f653/docs/methodology/README.md) — content SHA-256 `14a167f135f5a624c76f6f1ff770ba2c7729adb28afc351bb995ec301b9f3c10`
 - Published release: [v1.3.5](https://github.com/danielep71/K-SACCR/releases/tag/v1.3.5) (2026-12-08T18:11:20Z)
 
 ### 🏁 Milestones (tracking only)
@@ -30,12 +30,12 @@ Version 1.3.5 is the current release: the 1.3.5 GitHub Release carries the workb
 - v1.10.0 - Risk-Weighted Assets and Capital: historical snapshot recorded open; 0 closed / 2 open issues. Milestone URL no longer available as of 2026-10-27.
 - [v1.0.1 - Post release hardening](https://github.com/danielep71/K-SACCR/milestone/13): closed; 9 closed / 0 open issues.
 - [v1.0.2 - Clearing Coverage and CCP Completeness](https://github.com/danielep71/K-SACCR/milestone/14): closed; 10 closed / 0 open issues.
-- [v2.0.0 - Python Desktop Application](https://github.com/danielep71/K-SACCR/milestone/15): open; 5 closed / 6 open issues.
+- [v2.0.0 - Python Desktop Application](https://github.com/danielep71/K-SACCR/milestone/15): open; 7 closed / 4 open issues.
 - [v1.3.5 - COREP Templates](https://github.com/danielep71/K-SACCR/milestone/16): closed; 24 closed / 0 open issues.
 - v1.3.1 - Dashboard and reporting: historical snapshot recorded open; 0 closed / 0 open issues. Milestone URL no longer available as of 2026-11-11.
-- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): open; 25 closed / 7 open issues.
+- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): open; 34 closed / 1 open issues.
 - [v2.1.0 - Standalone Python Engine](https://github.com/danielep71/K-SACCR/milestone/21): open; 0 closed / 11 open issues.
-- [v1.6.0 - Exposure Analytics](https://github.com/danielep71/K-SACCR/milestone/22): open; 0 closed / 3 open issues.
+- [v1.6.0 - Exposure Analytics](https://github.com/danielep71/K-SACCR/milestone/22): open; 0 closed / 7 open issues.
 
 <a id="nmd"></a>
 ## 🧩 K-IRRBB NMDs
