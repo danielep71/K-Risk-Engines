@@ -7,13 +7,13 @@ Proposed automatically from public project sources; reviewed on merge. Release a
 <a id="saccr"></a>
 ## 🧩 K-SACCR
 
-Version 1.3.5 is the current release: the 1.3.5 GitHub Release carries the workbook and the user manual. The engine implements EU CRR and Basel CRE52. Basel rules are validated by the published CRE99 examples. The CRR rules that two sources exercise are validated: a bank&#x27;s production SA-CCR engine on a real portfolio (#667) and an independent implementation, the R package SACCR (#100). The other CRR rules are tested against illustrative values, not validated: see Validation and the methodology.
+Version 1.3.6 is the current release: the 1.3.6 GitHub Release carries the workbook and the user manual. The engine implements EU CRR and Basel CRE52. Basel rules are validated by the published CRE99 examples. The CRR rules that two sources exercise are validated: a bank&#x27;s production SA-CCR engine on a real portfolio (#667) and an independent implementation, the R package SACCR (#100). The other CRR rules are tested against illustrative values, not validated: see Validation and the methodology. 1.3.6 is the last public release. Development continues privately after it: later versions are not published in this repository, which stays public with its releases, source and history.
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-SACCR/blob/17424fb026b16d08c2e5ba5a04f261ab3ba148f5/README.md) — content SHA-256 `dbcb4ef7c96be0450eefb7aaf26e0cb56c4673a858e118175a0673e57f749b5c`
-- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/17424fb026b16d08c2e5ba5a04f261ab3ba148f5/docs/methodology/README.md) — content SHA-256 `d8a8573006d2629e8ca41b7886fb1401aa49c61638bcf4f3e41f1bed0a675c85`
-- Published release: [v1.3.5](https://github.com/danielep71/K-SACCR/releases/tag/v1.3.5) (2026-12-08T18:11:20Z)
+- [README.md](https://github.com/danielep71/K-SACCR/blob/8715f5527f5b2de09d576f27211e1de940690349/README.md) — content SHA-256 `cb00807123c6bdd8a63a5e92834565aa939ed11c2293498cd8053662533c3c8b`
+- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/8715f5527f5b2de09d576f27211e1de940690349/docs/methodology/README.md) — content SHA-256 `14a167f135f5a624c76f6f1ff770ba2c7729adb28afc351bb995ec301b9f3c10`
+- Published release: [v1.3.6](https://github.com/danielep71/K-SACCR/releases/tag/v1.3.6) (2026-12-30T11:56:17Z)
 
 ### 🏁 Milestones (tracking only)
 
@@ -30,12 +30,13 @@ Version 1.3.5 is the current release: the 1.3.5 GitHub Release carries the workb
 - v1.10.0 - Risk-Weighted Assets and Capital: historical snapshot recorded open; 0 closed / 2 open issues. Milestone URL no longer available as of 2026-10-27.
 - [v1.0.1 - Post release hardening](https://github.com/danielep71/K-SACCR/milestone/13): closed; 9 closed / 0 open issues.
 - [v1.0.2 - Clearing Coverage and CCP Completeness](https://github.com/danielep71/K-SACCR/milestone/14): closed; 10 closed / 0 open issues.
-- [v2.0.0 - Python Desktop Application](https://github.com/danielep71/K-SACCR/milestone/15): open; 5 closed / 6 open issues.
+- [v2.0.0 - Python Desktop Application](https://github.com/danielep71/K-SACCR/milestone/15): open; 7 closed / 4 open issues.
 - [v1.3.5 - COREP Templates](https://github.com/danielep71/K-SACCR/milestone/16): closed; 24 closed / 0 open issues.
 - v1.3.1 - Dashboard and reporting: historical snapshot recorded open; 0 closed / 0 open issues. Milestone URL no longer available as of 2026-11-11.
-- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): open; 25 closed / 7 open issues.
+- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): closed; 35 closed / 0 open issues.
 - [v2.1.0 - Standalone Python Engine](https://github.com/danielep71/K-SACCR/milestone/21): open; 0 closed / 11 open issues.
-- [v1.6.0 - Exposure Analytics](https://github.com/danielep71/K-SACCR/milestone/22): open; 0 closed / 3 open issues.
+- [v1.6.0 - Exposure Analytics](https://github.com/danielep71/K-SACCR/milestone/22): open; 0 closed / 7 open issues.
+- [v1.3.7 - Example Workbook and Usability Fixes](https://github.com/danielep71/K-SACCR/milestone/23): open; 2 closed / 4 open issues.
 
 <a id="nmd"></a>
 ## 🧩 K-IRRBB NMDs
@@ -163,15 +164,15 @@ Prototype. A prototype workbook of the EU profile is in the repository: it calcu
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-LCR/blob/743efbe98e08a47c8f247ddde6b76f3445d1fcfa/README.md) — content SHA-256 `c9dd6058b26d3cae655cee6b726103f60ebe7856ad7b7159c87c8665fc5a4234`
-- [docs/DECISIONS.md](https://github.com/danielep71/K-LCR/blob/743efbe98e08a47c8f247ddde6b76f3445d1fcfa/docs/DECISIONS.md) — content SHA-256 `e5ffc2452e1a65de66d8fccaa78abd85519865e93499c5f97c06f52d1628fc99`
+- [README.md](https://github.com/danielep71/K-LCR/blob/ef9cea3c309cc40b4194468e9752e66a33b4d070/README.md) — content SHA-256 `edf4eeddb860e793a275b646887c5844cb5821f23db64fbb9b2ae671621268ec`
+- [docs/DECISIONS.md](https://github.com/danielep71/K-LCR/blob/ef9cea3c309cc40b4194468e9752e66a33b4d070/docs/DECISIONS.md) — content SHA-256 `2a4ecd831f24ef0a8d4a3c8dfe8e2f2c962b5903ffd63058c9cafd92f1f9ed0a`
 - Published release: [v0.2.0](https://github.com/danielep71/K-LCR/releases/tag/v0.2.0) (2026-12-27T21:34:23Z)
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 - Repo setup](https://github.com/danielep71/K-LCR/milestone/1): closed; 59 closed / 0 open issues.
 - [v0.2.0 - Prototype setup](https://github.com/danielep71/K-LCR/milestone/2): closed; 36 closed / 0 open issues.
-- [v0.3.0 - Architecture and regulatory alignment](https://github.com/danielep71/K-LCR/milestone/3): open; 0 closed / 15 open issues.
+- [v0.3.0 - Architecture and regulatory alignment](https://github.com/danielep71/K-LCR/milestone/3): open; 1 closed / 16 open issues.
 - [v0.4.0 - EU LCR calculation engine](https://github.com/danielep71/K-LCR/milestone/4): open; 0 closed / 16 open issues.
 - [v0.5.0 - Guided Excel workbook](https://github.com/danielep71/K-LCR/milestone/5): open; 0 closed / 12 open issues.
 - [v0.6.0 - Independent validation and benchmarks](https://github.com/danielep71/K-LCR/milestone/6): open; 0 closed / 12 open issues.
