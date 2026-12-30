@@ -11,9 +11,9 @@ Version 1.3.6 is the current release: the 1.3.6 GitHub Release carries the workb
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-SACCR/blob/4df5c68f4476c15d8e534746ce94f642e977f653/README.md) — content SHA-256 `cb00807123c6bdd8a63a5e92834565aa939ed11c2293498cd8053662533c3c8b`
-- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/4df5c68f4476c15d8e534746ce94f642e977f653/docs/methodology/README.md) — content SHA-256 `14a167f135f5a624c76f6f1ff770ba2c7729adb28afc351bb995ec301b9f3c10`
-- Published release: [v1.3.5](https://github.com/danielep71/K-SACCR/releases/tag/v1.3.5) (2026-12-08T18:11:20Z)
+- [README.md](https://github.com/danielep71/K-SACCR/blob/8715f5527f5b2de09d576f27211e1de940690349/README.md) — content SHA-256 `cb00807123c6bdd8a63a5e92834565aa939ed11c2293498cd8053662533c3c8b`
+- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/8715f5527f5b2de09d576f27211e1de940690349/docs/methodology/README.md) — content SHA-256 `14a167f135f5a624c76f6f1ff770ba2c7729adb28afc351bb995ec301b9f3c10`
+- Published release: [v1.3.6](https://github.com/danielep71/K-SACCR/releases/tag/v1.3.6) (2026-12-30T11:56:17Z)
 
 ### 🏁 Milestones (tracking only)
 
@@ -33,9 +33,10 @@ Version 1.3.6 is the current release: the 1.3.6 GitHub Release carries the workb
 - [v2.0.0 - Python Desktop Application](https://github.com/danielep71/K-SACCR/milestone/15): open; 7 closed / 4 open issues.
 - [v1.3.5 - COREP Templates](https://github.com/danielep71/K-SACCR/milestone/16): closed; 24 closed / 0 open issues.
 - v1.3.1 - Dashboard and reporting: historical snapshot recorded open; 0 closed / 0 open issues. Milestone URL no longer available as of 2026-11-11.
-- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): open; 34 closed / 1 open issues.
+- [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): closed; 35 closed / 0 open issues.
 - [v2.1.0 - Standalone Python Engine](https://github.com/danielep71/K-SACCR/milestone/21): open; 0 closed / 11 open issues.
 - [v1.6.0 - Exposure Analytics](https://github.com/danielep71/K-SACCR/milestone/22): open; 0 closed / 7 open issues.
+- [v1.3.7 - Example Workbook and Usability Fixes](https://github.com/danielep71/K-SACCR/milestone/23): open; 2 closed / 4 open issues.
 
 <a id="nmd"></a>
 ## 🧩 K-IRRBB NMDs
@@ -163,8 +164,8 @@ Prototype. A prototype workbook of the EU profile is in the repository: it calcu
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-LCR/blob/96f52e23fd7fbb71ddf4d56ee2afd4e1cc6a469c/README.md) — content SHA-256 `f0c9e86abc7dd84d825fa8561c8edbacdf8f5826b1f12eaf495131e872b62998`
-- [docs/DECISIONS.md](https://github.com/danielep71/K-LCR/blob/96f52e23fd7fbb71ddf4d56ee2afd4e1cc6a469c/docs/DECISIONS.md) — content SHA-256 `8a85eb9aade94388be96d5f0d9829319e47d436aa8c8f1fd3ce15e05518d00a7`
+- [README.md](https://github.com/danielep71/K-LCR/blob/ef9cea3c309cc40b4194468e9752e66a33b4d070/README.md) — content SHA-256 `edf4eeddb860e793a275b646887c5844cb5821f23db64fbb9b2ae671621268ec`
+- [docs/DECISIONS.md](https://github.com/danielep71/K-LCR/blob/ef9cea3c309cc40b4194468e9752e66a33b4d070/docs/DECISIONS.md) — content SHA-256 `2a4ecd831f24ef0a8d4a3c8dfe8e2f2c962b5903ffd63058c9cafd92f1f9ed0a`
 - Published release: [v0.2.0](https://github.com/danielep71/K-LCR/releases/tag/v0.2.0) (2026-12-27T21:34:23Z)
 
 ### 🏁 Milestones (tracking only)
