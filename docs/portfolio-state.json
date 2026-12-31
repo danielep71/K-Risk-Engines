@@ -441,7 +441,7 @@
   {
     "id": "ssa",
     "repo": "danielep71/K-FRTB-SSA",
-    "status": "Version 0.3.0 is published, and the workbook is a prototype. Its GitHub Release holds the source bundle and the production workbook. I have compiled and run it in Excel on one host, Excel 16.0 build 20527, 64-bit, on Windows 11: at commit 2a195ee, which the tested environments list with its evidence, and at f8168db, the commit of the release, which its certification records. No other host has been run. The Basel rules are checked against the values MAR40 and the Basel Committee publish; the CRR regime is implemented but not validated, because I found no published worked example and no independent implementation to compare it with. Do not use a result for regulatory reporting, and do not read it as a statement of compliance with the Basel Framework or the CRR (what has been checked).",
+    "status": "Version 0.3.0 is published, 0.4.0 is prepared and not yet published, and the workbook is a prototype. The 0.3.0 GitHub Release holds the source bundle and the production workbook. I have compiled and run it in Excel on one host, Excel 16.0 build 20527, 64-bit, on Windows 11: at commit 2a195ee, which the tested environments list with its evidence, and at f8168db, the commit of the release, which its certification records. Later commits of 0.4.0, in preparation, ran on the same host in builds 20527 and 20625. No other host has been run. The Basel rules are checked against the values MAR40 and the Basel Committee publish; the CRR regime is implemented but not validated, because I found no published worked example and no independent implementation to compare it with. Do not use a result for regulatory reporting, and do not read it as a statement of compliance with the Basel Framework or the CRR (what has been checked).",
     "release": {
       "tag": "v0.3.0",
       "url": "https://github.com/danielep71/K-FRTB-SSA/releases/tag/v0.3.0",
@@ -478,24 +478,33 @@
       },
       {
         "number": 4,
-        "title": "v0.4.0 - TBD",
+        "title": "v0.4.0 - CRR commodities maturity ladder",
         "state": "open",
-        "open_issues": 8,
-        "closed_issues": 5,
+        "open_issues": 1,
+        "closed_issues": 23,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-FRTB-SSA/milestone/4"
+      },
+      {
+        "number": 5,
+        "title": "v1.0.0 - Stable release",
+        "state": "open",
+        "open_issues": 3,
+        "closed_issues": 0,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-FRTB-SSA/milestone/5"
       }
     ],
     "sources": [
       {
         "path": "README.md",
-        "sha256": "0a88e52ea2d768527a98a338126054fcd526b3c0d3901e8bc3ed9b35b6aefaef",
-        "url": "https://github.com/danielep71/K-FRTB-SSA/blob/8963e17fd43bd345a2df489b1b0622a33a1d8117/README.md"
+        "sha256": "f297c8fe9a1327703009757fa46d44670b88acd8af85c641cd1a594dd6d9815e",
+        "url": "https://github.com/danielep71/K-FRTB-SSA/blob/72ea43075b015147b246082a3eae15030f0f5242/README.md"
       },
       {
         "path": "docs/methodology/VALIDATION_PLAN.md",
-        "sha256": "7c505ac74127235aaf97bbc7e438828b573fca53150b4c75d6aa0a9c295aa2e3",
-        "url": "https://github.com/danielep71/K-FRTB-SSA/blob/8963e17fd43bd345a2df489b1b0622a33a1d8117/docs/methodology/VALIDATION_PLAN.md"
+        "sha256": "f362569986fbd5c2a32fce7c835e9d306c7f537e7fda38bb013ada7b8e1e376f",
+        "url": "https://github.com/danielep71/K-FRTB-SSA/blob/72ea43075b015147b246082a3eae15030f0f5242/docs/methodology/VALIDATION_PLAN.md"
       }
     ]
   },

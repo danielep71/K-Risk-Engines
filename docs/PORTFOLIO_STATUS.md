@@ -89,12 +89,12 @@ Version 0.5.0 is a prototype, tagged v0.5.0. It closes the v0.5.0 - Guided workb
 <a id="ssa"></a>
 ## 🧩 K-FRTB-SSA
 
-Version 0.3.0 is published, and the workbook is a prototype. Its GitHub Release holds the source bundle and the production workbook. I have compiled and run it in Excel on one host, Excel 16.0 build 20527, 64-bit, on Windows 11: at commit 2a195ee, which the tested environments list with its evidence, and at f8168db, the commit of the release, which its certification records. No other host has been run. The Basel rules are checked against the values MAR40 and the Basel Committee publish; the CRR regime is implemented but not validated, because I found no published worked example and no independent implementation to compare it with. Do not use a result for regulatory reporting, and do not read it as a statement of compliance with the Basel Framework or the CRR (what has been checked).
+Version 0.3.0 is published, 0.4.0 is prepared and not yet published, and the workbook is a prototype. The 0.3.0 GitHub Release holds the source bundle and the production workbook. I have compiled and run it in Excel on one host, Excel 16.0 build 20527, 64-bit, on Windows 11: at commit 2a195ee, which the tested environments list with its evidence, and at f8168db, the commit of the release, which its certification records. Later commits of 0.4.0, in preparation, ran on the same host in builds 20527 and 20625. No other host has been run. The Basel rules are checked against the values MAR40 and the Basel Committee publish; the CRR regime is implemented but not validated, because I found no published worked example and no independent implementation to compare it with. Do not use a result for regulatory reporting, and do not read it as a statement of compliance with the Basel Framework or the CRR (what has been checked).
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-FRTB-SSA/blob/8963e17fd43bd345a2df489b1b0622a33a1d8117/README.md) — content SHA-256 `0a88e52ea2d768527a98a338126054fcd526b3c0d3901e8bc3ed9b35b6aefaef`
-- [docs/methodology/VALIDATION_PLAN.md](https://github.com/danielep71/K-FRTB-SSA/blob/8963e17fd43bd345a2df489b1b0622a33a1d8117/docs/methodology/VALIDATION_PLAN.md) — content SHA-256 `7c505ac74127235aaf97bbc7e438828b573fca53150b4c75d6aa0a9c295aa2e3`
+- [README.md](https://github.com/danielep71/K-FRTB-SSA/blob/72ea43075b015147b246082a3eae15030f0f5242/README.md) — content SHA-256 `f297c8fe9a1327703009757fa46d44670b88acd8af85c641cd1a594dd6d9815e`
+- [docs/methodology/VALIDATION_PLAN.md](https://github.com/danielep71/K-FRTB-SSA/blob/72ea43075b015147b246082a3eae15030f0f5242/docs/methodology/VALIDATION_PLAN.md) — content SHA-256 `f362569986fbd5c2a32fce7c835e9d306c7f537e7fda38bb013ada7b8e1e376f`
 - Published release: [v0.3.0](https://github.com/danielep71/K-FRTB-SSA/releases/tag/v0.3.0) (2026-12-12T22:56:55Z)
 
 ### 🏁 Milestones (tracking only)
@@ -102,7 +102,8 @@ Version 0.3.0 is published, and the workbook is a prototype. Its GitHub Release 
 - [v0.1.0 - Initial setup](https://github.com/danielep71/K-FRTB-SSA/milestone/1): closed; 8 closed / 0 open issues.
 - [v0.2.0 - Prototype setup](https://github.com/danielep71/K-FRTB-SSA/milestone/2): closed; 27 closed / 0 open issues.
 - [v0.3.0 - CRR regime](https://github.com/danielep71/K-FRTB-SSA/milestone/3): closed; 38 closed / 0 open issues.
-- [v0.4.0 - TBD](https://github.com/danielep71/K-FRTB-SSA/milestone/4): open; 5 closed / 8 open issues.
+- [v0.4.0 - CRR commodities maturity ladder](https://github.com/danielep71/K-FRTB-SSA/milestone/4): open; 23 closed / 1 open issues.
+- [v1.0.0 - Stable release](https://github.com/danielep71/K-FRTB-SSA/milestone/5): open; 0 closed / 3 open issues.
 
 <a id="prepayment"></a>
 ## 🧩 K-IRRBB Prepayment Models
