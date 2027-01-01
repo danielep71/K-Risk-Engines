@@ -2,12 +2,12 @@
   {
     "id": "saccr",
     "repo": "danielep71/K-SACCR",
-    "status": "Version 1.3.6 is the current release: the 1.3.6 GitHub Release carries the workbook and the user manual. The engine implements EU CRR and Basel CRE52. Basel rules are validated by the published CRE99 examples. The CRR rules that two sources exercise are validated: a bank's production SA-CCR engine on a real portfolio (#667) and an independent implementation, the R package SACCR (#100). The other CRR rules are tested against illustrative values, not validated: see Validation and the methodology. 1.3.6 is the last public release. Development continues privately after it: later versions are not published in this repository, which stays public with its releases, source and history.",
+    "status": "Version 1.3.7 is the current release: the 1.3.7 GitHub Release carries the workbook, the user manual and a pseudo-real example. The engine implements EU CRR and Basel CRE52. Basel rules are validated by the published CRE99 examples. The CRR rules that two sources exercise are validated: a bank's production SA-CCR engine on a real portfolio (#667) and an independent implementation, the R package SACCR (#100). The other CRR rules are tested against illustrative values, not validated: see Validation and the methodology. 1.3.7 is the last public release. Development continues privately after it: later versions are not published in this repository, which stays public with its releases, source and history. Until 2027-12-31 it is in a security-only window: security reports are accepted and assessed, and no new feature is added.",
     "release": {
-      "tag": "v1.3.6",
-      "url": "https://github.com/danielep71/K-SACCR/releases/tag/v1.3.6",
-      "published_at": "2026-12-30T11:56:17Z",
-      "notes_sha256": "4357798ddebea8564e38abb93861bcd9c083e2bcfbf35b35d229846804093580"
+      "tag": "v1.3.7",
+      "url": "https://github.com/danielep71/K-SACCR/releases/tag/v1.3.7",
+      "published_at": "2026-12-31T12:16:02Z",
+      "notes_sha256": "77c93a107135cdf376588232bb279486c7779b9c2f82fef95699ce42159138e6"
     },
     "milestones": [
       {
@@ -188,23 +188,23 @@
       {
         "number": 23,
         "title": "v1.3.7 - Example Workbook and Usability Fixes",
-        "state": "open",
-        "open_issues": 4,
-        "closed_issues": 2,
-        "closed_at": null,
+        "state": "closed",
+        "open_issues": 0,
+        "closed_issues": 11,
+        "closed_at": "2026-12-31T16:38:07Z",
         "html_url": "https://github.com/danielep71/K-SACCR/milestone/23"
       }
     ],
     "sources": [
       {
         "path": "README.md",
-        "sha256": "cb00807123c6bdd8a63a5e92834565aa939ed11c2293498cd8053662533c3c8b",
-        "url": "https://github.com/danielep71/K-SACCR/blob/8715f5527f5b2de09d576f27211e1de940690349/README.md"
+        "sha256": "5ef92e56ad54bde0692ef44b85f0f63ec7568acb5b6a2c06a2014a5d903bf598",
+        "url": "https://github.com/danielep71/K-SACCR/blob/4ab378145ce9f1db9df0ea8acae9f49d690e443b/README.md"
       },
       {
         "path": "docs/methodology/README.md",
-        "sha256": "14a167f135f5a624c76f6f1ff770ba2c7729adb28afc351bb995ec301b9f3c10",
-        "url": "https://github.com/danielep71/K-SACCR/blob/8715f5527f5b2de09d576f27211e1de940690349/docs/methodology/README.md"
+        "sha256": "c88af4629190b2bf9e52b2bfea7980a4884ae25796ba7b1e12f4d85991498af0",
+        "url": "https://github.com/danielep71/K-SACCR/blob/4ab378145ce9f1db9df0ea8acae9f49d690e443b/docs/methodology/README.md"
       }
     ]
   },
@@ -443,10 +443,10 @@
     "repo": "danielep71/K-FRTB-SSA",
     "status": "Version 0.3.0 is published, 0.4.0 is prepared and not yet published, and the workbook is a prototype. The 0.3.0 GitHub Release holds the source bundle and the production workbook. I have compiled and run it in Excel on one host, Excel 16.0 build 20527, 64-bit, on Windows 11: at commit 2a195ee, which the tested environments list with its evidence, and at f8168db, the commit of the release, which its certification records. Later commits of 0.4.0, in preparation, ran on the same host in builds 20527 and 20625. No other host has been run. The Basel rules are checked against the values MAR40 and the Basel Committee publish; the CRR regime is implemented but not validated, because I found no published worked example and no independent implementation to compare it with. Do not use a result for regulatory reporting, and do not read it as a statement of compliance with the Basel Framework or the CRR (what has been checked).",
     "release": {
-      "tag": "v0.3.0",
-      "url": "https://github.com/danielep71/K-FRTB-SSA/releases/tag/v0.3.0",
-      "published_at": "2026-12-12T22:56:55Z",
-      "notes_sha256": "30722bf1470396b29a0c3169aec746ec64e43879e1ce6240847df998cd53bfa9"
+      "tag": "v0.4.0",
+      "url": "https://github.com/danielep71/K-FRTB-SSA/releases/tag/v0.4.0",
+      "published_at": "2026-12-31T10:05:40Z",
+      "notes_sha256": "41fbca08e64a88ae6a7b29378fdcfd79f98e1a3d4dfe64f39c09c86493dce4e6"
     },
     "milestones": [
       {
@@ -479,20 +479,29 @@
       {
         "number": 4,
         "title": "v0.4.0 - CRR commodities maturity ladder",
-        "state": "open",
-        "open_issues": 1,
-        "closed_issues": 23,
-        "closed_at": null,
+        "state": "closed",
+        "open_issues": 0,
+        "closed_issues": 24,
+        "closed_at": "2026-12-31T09:42:28Z",
         "html_url": "https://github.com/danielep71/K-FRTB-SSA/milestone/4"
       },
       {
         "number": 5,
         "title": "v1.0.0 - Stable release",
         "state": "open",
-        "open_issues": 3,
+        "open_issues": 0,
         "closed_issues": 0,
         "closed_at": null,
         "html_url": "https://github.com/danielep71/K-FRTB-SSA/milestone/5"
+      },
+      {
+        "number": 6,
+        "title": "v0.5.0 - Workbook interface",
+        "state": "open",
+        "open_issues": 3,
+        "closed_issues": 6,
+        "closed_at": null,
+        "html_url": "https://github.com/danielep71/K-FRTB-SSA/milestone/6"
       }
     ],
     "sources": [
