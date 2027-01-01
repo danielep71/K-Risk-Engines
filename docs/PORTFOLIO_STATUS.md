@@ -7,13 +7,13 @@ Proposed automatically from public project sources; reviewed on merge. Release a
 <a id="saccr"></a>
 ## 🧩 K-SACCR
 
-Version 1.3.6 is the current release: the 1.3.6 GitHub Release carries the workbook and the user manual. The engine implements EU CRR and Basel CRE52. Basel rules are validated by the published CRE99 examples. The CRR rules that two sources exercise are validated: a bank&#x27;s production SA-CCR engine on a real portfolio (#667) and an independent implementation, the R package SACCR (#100). The other CRR rules are tested against illustrative values, not validated: see Validation and the methodology. 1.3.6 is the last public release. Development continues privately after it: later versions are not published in this repository, which stays public with its releases, source and history.
+Version 1.3.7 is the current release: the 1.3.7 GitHub Release carries the workbook, the user manual and a pseudo-real example. The engine implements EU CRR and Basel CRE52. Basel rules are validated by the published CRE99 examples. The CRR rules that two sources exercise are validated: a bank&#x27;s production SA-CCR engine on a real portfolio (#667) and an independent implementation, the R package SACCR (#100). The other CRR rules are tested against illustrative values, not validated: see Validation and the methodology. 1.3.7 is the last public release. Development continues privately after it: later versions are not published in this repository, which stays public with its releases, source and history. Until 2027-12-31 it is in a security-only window: security reports are accepted and assessed, and no new feature is added.
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-SACCR/blob/8715f5527f5b2de09d576f27211e1de940690349/README.md) — content SHA-256 `cb00807123c6bdd8a63a5e92834565aa939ed11c2293498cd8053662533c3c8b`
-- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/8715f5527f5b2de09d576f27211e1de940690349/docs/methodology/README.md) — content SHA-256 `14a167f135f5a624c76f6f1ff770ba2c7729adb28afc351bb995ec301b9f3c10`
-- Published release: [v1.3.6](https://github.com/danielep71/K-SACCR/releases/tag/v1.3.6) (2026-12-30T11:56:17Z)
+- [README.md](https://github.com/danielep71/K-SACCR/blob/4ab378145ce9f1db9df0ea8acae9f49d690e443b/README.md) — content SHA-256 `5ef92e56ad54bde0692ef44b85f0f63ec7568acb5b6a2c06a2014a5d903bf598`
+- [docs/methodology/README.md](https://github.com/danielep71/K-SACCR/blob/4ab378145ce9f1db9df0ea8acae9f49d690e443b/docs/methodology/README.md) — content SHA-256 `c88af4629190b2bf9e52b2bfea7980a4884ae25796ba7b1e12f4d85991498af0`
+- Published release: [v1.3.7](https://github.com/danielep71/K-SACCR/releases/tag/v1.3.7) (2026-12-31T12:16:02Z)
 
 ### 🏁 Milestones (tracking only)
 
@@ -36,7 +36,7 @@ Version 1.3.6 is the current release: the 1.3.6 GitHub Release carries the workb
 - [v1.3.6 - Limits and Dashboard](https://github.com/danielep71/K-SACCR/milestone/18): closed; 35 closed / 0 open issues.
 - [v2.1.0 - Standalone Python Engine](https://github.com/danielep71/K-SACCR/milestone/21): open; 0 closed / 11 open issues.
 - [v1.6.0 - Exposure Analytics](https://github.com/danielep71/K-SACCR/milestone/22): open; 0 closed / 7 open issues.
-- [v1.3.7 - Example Workbook and Usability Fixes](https://github.com/danielep71/K-SACCR/milestone/23): open; 2 closed / 4 open issues.
+- [v1.3.7 - Example Workbook and Usability Fixes](https://github.com/danielep71/K-SACCR/milestone/23): closed; 11 closed / 0 open issues.
 
 <a id="nmd"></a>
 ## 🧩 K-IRRBB NMDs
@@ -89,20 +89,22 @@ Version 0.5.0 is a prototype, tagged v0.5.0. It closes the v0.5.0 - Guided workb
 <a id="ssa"></a>
 ## 🧩 K-FRTB-SSA
 
-Version 0.3.0 is published, and the workbook is a prototype. Its GitHub Release holds the source bundle and the production workbook. I have compiled and run it in Excel on one host, Excel 16.0 build 20527, 64-bit, on Windows 11: at commit 2a195ee, which the tested environments list with its evidence, and at f8168db, the commit of the release, which its certification records. No other host has been run. The Basel rules are checked against the values MAR40 and the Basel Committee publish; the CRR regime is implemented but not validated, because I found no published worked example and no independent implementation to compare it with. Do not use a result for regulatory reporting, and do not read it as a statement of compliance with the Basel Framework or the CRR (what has been checked).
+Version 0.3.0 is published, 0.4.0 is prepared and not yet published, and the workbook is a prototype. The 0.3.0 GitHub Release holds the source bundle and the production workbook. I have compiled and run it in Excel on one host, Excel 16.0 build 20527, 64-bit, on Windows 11: at commit 2a195ee, which the tested environments list with its evidence, and at f8168db, the commit of the release, which its certification records. Later commits of 0.4.0, in preparation, ran on the same host in builds 20527 and 20625. No other host has been run. The Basel rules are checked against the values MAR40 and the Basel Committee publish; the CRR regime is implemented but not validated, because I found no published worked example and no independent implementation to compare it with. Do not use a result for regulatory reporting, and do not read it as a statement of compliance with the Basel Framework or the CRR (what has been checked).
 
 ### 🔗 Sources
 
-- [README.md](https://github.com/danielep71/K-FRTB-SSA/blob/8963e17fd43bd345a2df489b1b0622a33a1d8117/README.md) — content SHA-256 `0a88e52ea2d768527a98a338126054fcd526b3c0d3901e8bc3ed9b35b6aefaef`
-- [docs/methodology/VALIDATION_PLAN.md](https://github.com/danielep71/K-FRTB-SSA/blob/8963e17fd43bd345a2df489b1b0622a33a1d8117/docs/methodology/VALIDATION_PLAN.md) — content SHA-256 `7c505ac74127235aaf97bbc7e438828b573fca53150b4c75d6aa0a9c295aa2e3`
-- Published release: [v0.3.0](https://github.com/danielep71/K-FRTB-SSA/releases/tag/v0.3.0) (2026-12-12T22:56:55Z)
+- [README.md](https://github.com/danielep71/K-FRTB-SSA/blob/72ea43075b015147b246082a3eae15030f0f5242/README.md) — content SHA-256 `f297c8fe9a1327703009757fa46d44670b88acd8af85c641cd1a594dd6d9815e`
+- [docs/methodology/VALIDATION_PLAN.md](https://github.com/danielep71/K-FRTB-SSA/blob/72ea43075b015147b246082a3eae15030f0f5242/docs/methodology/VALIDATION_PLAN.md) — content SHA-256 `f362569986fbd5c2a32fce7c835e9d306c7f537e7fda38bb013ada7b8e1e376f`
+- Published release: [v0.4.0](https://github.com/danielep71/K-FRTB-SSA/releases/tag/v0.4.0) (2026-12-31T10:05:40Z)
 
 ### 🏁 Milestones (tracking only)
 
 - [v0.1.0 - Initial setup](https://github.com/danielep71/K-FRTB-SSA/milestone/1): closed; 8 closed / 0 open issues.
 - [v0.2.0 - Prototype setup](https://github.com/danielep71/K-FRTB-SSA/milestone/2): closed; 27 closed / 0 open issues.
 - [v0.3.0 - CRR regime](https://github.com/danielep71/K-FRTB-SSA/milestone/3): closed; 38 closed / 0 open issues.
-- [v0.4.0 - TBD](https://github.com/danielep71/K-FRTB-SSA/milestone/4): open; 5 closed / 8 open issues.
+- [v0.4.0 - CRR commodities maturity ladder](https://github.com/danielep71/K-FRTB-SSA/milestone/4): closed; 24 closed / 0 open issues.
+- [v1.0.0 - Stable release](https://github.com/danielep71/K-FRTB-SSA/milestone/5): open; 0 closed / 0 open issues.
+- [v0.5.0 - Workbook interface](https://github.com/danielep71/K-FRTB-SSA/milestone/6): open; 6 closed / 3 open issues.
 
 <a id="prepayment"></a>
 ## 🧩 K-IRRBB Prepayment Models
